@@ -1,0 +1,268 @@
+
+==============================================================================
+1. Cadastro público C6, aba PLOA 2025: peso por tipo de curso
+==============================================================================
+linhas: 16108
+tipo                                 linhas  nomes  pesos (valor: linhas)
+QUALIFICACAO PROFISSIONAL (FIC)        6542   4887  1.0: 6542
+FORMACAO CONTINUADA                    5214   5169  1.0: 5214
+TECNICO                                1150    318  1.0: 234, 1.5: 175, 2.0: 270, 2.5: 471
+FORMACAO INICIAL                       1077   1063  1.0: 1077
+ESPECIALIZACAO (LATO SENSU)             743    509  1.0: 536, 1.5: 32, 2.0: 74, 2.5: 101
+TECNOLOGIA                              490    130  1.0: 138, 1.5: 33, 2.0: 70, 2.5: 249
+BACHARELADO                             355     84  1.0: 66, 1.5: 26, 2.0: 44, 2.5: 219
+LICENCIATURA                            311     88  2.5: 311
+MESTRADO PROFISSIONAL                    87     61  1.0: 1, 3.75: 86
+MESTRADO                                 65     47  3.75: 65
+DOUTORADO                                32     14  3.75: 32
+EDUCACAO INFANTIL                         9      2  2.0: 9
+ENSINO FUNDAMENTAL I                      8      1  2.0: 8
+ENSINO FUNDAMENTAL II                     8      1  1.5: 8
+ESPECIALIZACAO TECNICA                    7      7  1.0: 7
+ENSINO MEDIO                              6      1  1.5: 6
+DOUTORADO PROFISSIONAL                    2      2  3.75: 2
+ENSINO FUNDAMENTAL (ANOS FINAIS)          1      1  1.5: 1
+ENSINO FUNDAMENTAL (ANOS INICIAIS)        1      1  2.0: 1
+
+Regras de peso fixo conferidas contra o cadastro:
+  QUALIFICACAO PROFISSIONAL (FIC)      peso 1.0    6542 de  6542 linhas
+  FORMACAO INICIAL                     peso 1.0    1077 de  1077 linhas
+  FORMACAO CONTINUADA                  peso 1.0    5214 de  5214 linhas
+  LICENCIATURA                         peso 2.5     311 de   311 linhas
+  MESTRADO                             peso 3.75     65 de    65 linhas
+  MESTRADO PROFISSIONAL                peso 3.75     86 de    87 linhas  <-- exceções
+  DOUTORADO                            peso 3.75     32 de    32 linhas
+  DOUTORADO PROFISSIONAL               peso 3.75      2 de     2 linhas
+  ENSINO MEDIO                         peso 1.5       6 de     6 linhas
+  ENSINO FUNDAMENTAL I                 peso 2.0       8 de     8 linhas
+  ENSINO FUNDAMENTAL II                peso 1.5       8 de     8 linhas
+  ESPECIALIZACAO TECNICA               peso 1.0       7 de     7 linhas
+
+Mesmo nome e tipo com mais de um peso (cadastro acumula versões):
+  TECNICO                                66 de  318 nomes (20.8%)
+  TECNOLOGIA                             28 de  130 nomes (21.5%)
+  BACHARELADO                            15 de   84 nomes (17.9%)
+  ESPECIALIZACAO (LATO SENSU)            16 de  509 nomes (3.1%)
+
+Fator de esforço de curso (coluna do cadastro; é insumo da PNP, não da Matriz):
+  TECNICO                              min 1.00  max 1.50  igual a 1,00 em 609 de 1150
+  TECNOLOGIA                           min 1.00  max 1.50  igual a 1,00 em 248 de 490
+  BACHARELADO                          min 1.00  max 1.50  igual a 1,00 em 152 de 355
+  LICENCIATURA                         min 1.00  max 1.27  igual a 1,00 em 185 de 311
+  ESPECIALIZACAO (LATO SENSU)          min 1.00  max 1.15  igual a 1,00 em 729 de 743
+  MESTRADO                             min 1.00  max 1.00  igual a 1,00 em 65 de 65
+
+Bônus agropecuária = SIM, por tipo:
+  TECNICO: 125, TECNOLOGIA: 71, BACHARELADO: 55, ESPECIALIZACAO (LATO SENSU): 29, MESTRADO PROFISSIONAL: 15, LICENCIATURA: 8, MESTRADO: 5, DOUTORADO: 1, QUALIFICACAO PROFISSIONAL (FIC): 1
+  por eixo: RECURSOS NATURAIS: 177, PRODUCAO ALIMENTICIA: 54, NAO PREVISTO: 52, PRODUCAO INDUSTRIAL: 9, DESENVOLVIMENTO EDUCACIONAL E SOCIAL: 8, CONTROLE E PROCESSOS INDUSTRIAIS: 5, AMBIENTE E SAUDE: 2, INFRAESTRUTURA: 1, AMBIENTE, SAUDE E SEGURANCA: 1, GESTAO E NEGOCIOS: 1
+
+Carga horária de catálogo no cadastro, por tipo (valor: linhas):
+  TECNICO                      1200: 693, 800: 297, 1000: 143, vazio: 10, 1600: 3, 540: 2, 0: 1, 2000: 1
+  TECNOLOGIA                   2400: 255, 1600: 162, 2000: 64, 3000: 5, 1200: 2, vazio: 2
+  BACHARELADO                  3600: 168, 2400: 55, 3200: 43, 3000: 31, 4000: 31, 2700: 15, 3700: 5, 1600: 4
+  LICENCIATURA                 3200: 290, vazio: 8, 2800: 5, 540: 5, 2400: 3
+  ESPECIALIZACAO (LATO SENSU)  360: 740, 2400: 3
+  MESTRADO                     360: 65
+  MESTRADO PROFISSIONAL        360: 85, 480: 1, vazio: 1
+  DOUTORADO                    460: 20, vazio: 12
+
+==============================================================================
+2. Cadastro público C6, aba 'Cópia de PLOA 2027' (pesos 1,5 e 2,5 recuperados de datas)
+==============================================================================
+linhas: 907 (todas com situação Ativo)
+  QUALIFICACAO PROFISSIONAL (FIC)       334  1.0: 334
+  ESPECIALIZACAO (LATO SENSU)           180  1.0: 9, 1.5: 5, 2.0: 6, 2.5: 160
+  TECNICO                               161  1.0: 40, 1.5: 24, 2.0: 31, 2.5: 66
+  TECNOLOGIA                             77  1.0: 24, 1.5: 7, 2.0: 9, 2.5: 37
+  BACHARELADO                            65  1.0: 19, 1.5: 4, 2.0: 4, 2.5: 37, None: 1
+  LICENCIATURA                           30  1.0: 2, 2.5: 28
+  MESTRADO PROFISSIONAL                  24  3.75: 24
+  DOUTORADO                              13  3.75: 13
+  MESTRADO                               13  3.75: 13
+  ESPECIALIZACAO TECNICA                  6  1.0: 6
+  EDUCACAO INFANTIL                       1  2.0: 1
+  ENSINO FUNDAMENTAL II                   1  1.5: 1
+  ENSINO FUNDAMENTAL I                    1  2.0: 1
+  ENSINO MEDIO                            1  1.5: 1
+
+==============================================================================
+3. CNCT (4ª ed., portal em 30/12/2026): laboratórios -> peso, contra os cadastros
+==============================================================================
+cursos: 218 | CH mínima: {'1200': 143, '800': 51, '1000': 24}
+itens 'Laboratório…' por curso (n: cursos): {0: 3, 1: 49, 2: 51, 3: 33, 4: 25, 5: 20, 6: 13, 7: 5, 8: 4, 9: 1, 10: 5, 11: 1, 12: 3, 13: 1, 15: 1, 16: 2, 19: 1}
+peso previsto por V1 (peso: cursos): {1.0: 52, 1.5: 51, 2.0: 33, 2.5: 82}
+
+-- CNCT x C6 PLOA 2027 (TECNICO)
+   cursos do catálogo: 218 | com peso no alvo: 135
+   V1 itens 'Laboratório…'                        peso único: 134 | iguais: 104 (78%) | previsto ∈ pesos do alvo: 105 de 135
+      divergências (previsto -> cadastrado): 1.0->1.5: 3, 1.0->2.0: 3, 1.0->2.5: 3, 1.5->1.0: 1, 1.5->2.0: 10, 1.5->2.5: 3, 2.0->2.5: 4, 2.5->1.0: 3
+      cadastro acima do previsto: 26 | abaixo: 4
+   V2 V1 + 1 por item no plural ('Laboratórios…') peso único: 134 | iguais: 106 (79%) | previsto ∈ pesos do alvo: 107 de 135
+      divergências (previsto -> cadastrado): 1.0->1.5: 3, 1.0->2.0: 3, 1.0->2.5: 3, 1.5->1.0: 1, 1.5->2.0: 7, 1.5->2.5: 2, 2.0->2.5: 5, 2.5->1.0: 3, 2.5->2.0: 1
+      cadastro acima do previsto: 23 | abaixo: 5
+   V3 V1 + demais ambientes (oficina, unidade…)   peso único: 134 | iguais: 127 (95%) | previsto ∈ pesos do alvo: 128 de 135
+      divergências (previsto -> cadastrado): 2.0->1.0: 3, 2.0->2.5: 1, 2.5->1.0: 3
+      cadastro acima do previsto: 1 | abaixo: 6
+
+-- CNCT x C6 PLOA 2025 (TECNICO)
+   cursos do catálogo: 218 | com peso no alvo: 149
+   V1 itens 'Laboratório…'                        peso único:  94 | iguais:  74 (79%) | previsto ∈ pesos do alvo: 115 de 149
+      divergências (previsto -> cadastrado): 1.0->1.5: 2, 1.0->2.5: 1, 1.5->1.0: 3, 1.5->2.0: 3, 1.5->2.5: 1, 2.0->1.0: 4, 2.0->1.5: 1, 2.0->2.5: 2, 2.5->1.0: 1, 2.5->2.0: 2
+      cadastro acima do previsto: 9 | abaixo: 11
+   V2 V1 + 1 por item no plural ('Laboratórios…') peso único:  94 | iguais:  74 (79%) | previsto ∈ pesos do alvo: 117 de 149
+      divergências (previsto -> cadastrado): 1.0->1.5: 2, 1.0->2.5: 1, 1.5->1.0: 3, 1.5->2.0: 2, 2.0->1.0: 3, 2.0->1.5: 1, 2.0->2.5: 3, 2.5->1.0: 2, 2.5->2.0: 3
+      cadastro acima do previsto: 8 | abaixo: 12
+   V3 V1 + demais ambientes (oficina, unidade…)   peso único:  94 | iguais:  80 (85%) | previsto ∈ pesos do alvo: 134 de 149
+      divergências (previsto -> cadastrado): 2.0->1.0: 6, 2.0->1.5: 1, 2.0->2.5: 1, 2.5->1.0: 3, 2.5->1.5: 1, 2.5->2.0: 2
+      cadastro acima do previsto: 1 | abaixo: 13
+
+   Divergências V1 contra C6 PLOA 2027:
+      Técnico em Agente Comunitário de Saúde: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Veterinária: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 1.0
+      Técnico em Controle Ambiental: 3 lab. (+2 outros) -> previsto 2.0, cadastrado 2.5
+      Técnico em Meio Ambiente: 1 lab. (+1 outros) -> previsto 1.0, cadastrado 1.5
+      Técnico em Meteorologia: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Fabricação Mecânica: 8 lab. (+1 outros) -> previsto 2.5, cadastrado 1.0
+      Técnico em Alimentação Escolar: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Biblioteconomia: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Infraestrutura Escolar: 4 lab. (+0 outros) -> previsto 2.5, cadastrado 1.0
+      Técnico em Tradução e Interpretação de Libras: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Brinquedoteca: 1 lab. (+5 outros) -> previsto 1.0, cadastrado 2.5
+      Técnico em Laboratório de Ciências da Natureza: 4 lab. (+1 outros) -> previsto 2.5, cadastrado 1.0
+      Técnico em Multimeios Didáticos: 2 lab. (+3 outros) -> previsto 1.5, cadastrado 2.5
+      Técnico em Logística: 1 lab. (+1 outros) -> previsto 1.0, cadastrado 1.5
+      Técnico em Alimentos: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.5
+      Técnico em Cervejaria: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Viticultura e Enologia: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Processos Fotográficos: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Produção de Áudio e Vídeo: 1 lab. (+2 outros) -> previsto 1.0, cadastrado 2.0
+      Técnico em Produção de Moda: 3 lab. (+2 outros) -> previsto 2.0, cadastrado 2.5
+      Técnico em Artes Visuais: 1 lab. (+3 outros) -> previsto 1.0, cadastrado 2.5
+      Técnico em Instrumento Musical: 1 lab. (+1 outros) -> previsto 1.0, cadastrado 1.5
+      Técnico em Teatro: 1 lab. (+3 outros) -> previsto 1.0, cadastrado 2.5
+      Técnico em Pesca: 3 lab. (+1 outros) -> previsto 2.0, cadastrado 2.5
+      Técnico em Agropecuária: 3 lab. (+1 outros) -> previsto 2.0, cadastrado 2.5
+      Técnico em Apicultura: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Cafeicultura: 2 lab. (+3 outros) -> previsto 1.5, cadastrado 2.5
+      Técnico em Fruticultura: 1 lab. (+2 outros) -> previsto 1.0, cadastrado 2.0
+      Técnico em Zootecnia: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Técnico em Agenciamento de Viagem: 1 lab. (+2 outros) -> previsto 1.0, cadastrado 2.0
+
+==============================================================================
+4. CNCST (4ª ed., portal em 30/12/2026): laboratórios -> peso de TECNOLOGIA
+==============================================================================
+cursos: 153 | CH mínima: {'2000': 17, '1600': 54, '2400': 82}
+
+-- CNCST x C6 PLOA 2027 (TECNOLOGIA)
+   cursos do catálogo: 153 | com peso no alvo: 68
+   V1 itens 'Laboratório…'                        peso único:  67 | iguais:  55 (82%) | previsto ∈ pesos do alvo:  56 de  68
+      divergências (previsto -> cadastrado): 1.0->2.0: 1, 1.0->2.5: 1, 1.5->1.0: 2, 1.5->2.0: 1, 1.5->2.5: 1, 2.0->1.5: 1, 2.0->2.5: 3, 2.5->1.0: 1, 2.5->1.5: 1
+      cadastro acima do previsto: 7 | abaixo: 5
+   V2 V1 + 1 por item no plural ('Laboratórios…') peso único:  67 | iguais:  55 (82%) | previsto ∈ pesos do alvo:  56 de  68
+      divergências (previsto -> cadastrado): 1.0->2.0: 1, 1.0->2.5: 1, 1.5->1.0: 2, 1.5->2.0: 1, 1.5->2.5: 1, 2.0->1.5: 1, 2.0->2.5: 3, 2.5->1.0: 1, 2.5->1.5: 1
+      cadastro acima do previsto: 7 | abaixo: 5
+   V3 V1 + demais ambientes (oficina, unidade…)   peso único:  67 | iguais:  58 (87%) | previsto ∈ pesos do alvo:  59 de  68
+      divergências (previsto -> cadastrado): 1.0->2.0: 1, 1.5->1.0: 3, 2.0->1.5: 1, 2.0->2.5: 1, 2.5->1.0: 1, 2.5->1.5: 1, 2.5->2.0: 1
+      cadastro acima do previsto: 2 | abaixo: 7
+
+-- CNCST x C6 PLOA 2025 (TECNOLOGIA)
+   cursos do catálogo: 153 | com peso no alvo: 74
+   V1 itens 'Laboratório…'                        peso único:  49 | iguais:  43 (88%) | previsto ∈ pesos do alvo:  66 de  74
+      divergências (previsto -> cadastrado): 1.0->2.0: 1, 1.5->1.0: 1, 2.0->2.5: 3, 2.5->1.5: 1
+      cadastro acima do previsto: 4 | abaixo: 2
+   V2 V1 + 1 por item no plural ('Laboratórios…') peso único:  49 | iguais:  43 (88%) | previsto ∈ pesos do alvo:  66 de  74
+      divergências (previsto -> cadastrado): 1.0->2.0: 1, 1.5->1.0: 1, 2.0->2.5: 3, 2.5->1.5: 1
+      cadastro acima do previsto: 4 | abaixo: 2
+   V3 V1 + demais ambientes (oficina, unidade…)   peso único:  49 | iguais:  44 (90%) | previsto ∈ pesos do alvo:  68 de  74
+      divergências (previsto -> cadastrado): 1.0->2.0: 1, 1.5->1.0: 1, 2.0->2.5: 1, 2.5->1.5: 1, 2.5->2.0: 1
+      cadastro acima do previsto: 2 | abaixo: 3
+
+   Divergências V1 contra C6 PLOA 2027:
+      Tecnologia em Gestão Ambiental: 2 lab. (+0 outros) -> previsto 1.5, cadastrado 1.0
+      Tecnologia em Energias Renováveis: 6 lab. (+0 outros) -> previsto 2.5, cadastrado 1.0
+      Tecnologia em Processos Escolares: 2 lab. (+1 outros) -> previsto 1.5, cadastrado 2.0
+      Tecnologia em Agrocomputação: 9 lab. (+0 outros) -> previsto 2.5, cadastrado 1.5
+      Tecnologia em Redes de Computadores: 3 lab. (+0 outros) -> previsto 2.0, cadastrado 1.5
+      Tecnologia em Sistemas Embarcados: 2 lab. (+0 outros) -> previsto 1.5, cadastrado 1.0
+      Tecnologia em Conservação e Restauro: 2 lab. (+2 outros) -> previsto 1.5, cadastrado 2.5
+      Tecnologia em Design de Interiores: 3 lab. (+1 outros) -> previsto 2.0, cadastrado 2.5
+      Tecnologia em Produção Publicitária: 1 lab. (+3 outros) -> previsto 1.0, cadastrado 2.5
+      Tecnologia em Processos Químicos: 3 lab. (+0 outros) -> previsto 2.0, cadastrado 2.5
+      Tecnologia em Gastronomia: 3 lab. (+1 outros) -> previsto 2.0, cadastrado 2.5
+      Tecnologia em Hotelaria: 1 lab. (+0 outros) -> previsto 1.0, cadastrado 2.0
+
+==============================================================================
+5. Carga horária: CH mínima do catálogo x 'CH' do cadastro C6 PLOA 2027
+==============================================================================
+  CNCT x TECNICO         iguais: 133 | diferentes: 2
+      Técnico em Fabricação Mecânica: catálogo 1200, cadastro [3200.0]
+      Técnico em Desenvolvimento de Sistemas: catálogo 1200, cadastro [3200.0]
+  CNCST x TECNOLOGIA     iguais: 68 | diferentes: 0
+
+==============================================================================
+6. Verticalização: peso de TECNOLOGIA e BACHARELADO por eixo (C6 PLOA 2025)
+==============================================================================
+  TECNICO
+    AMBIENTE E SAUDE                           n=  85  moda 2.0 (41%)  {1.0: 8, 1.5: 21, 2.0: 35, 2.5: 21}
+    AMBIENTE, SAUDE E SEGURANCA                n=  27  moda 1.5 (30%)  {1.0: 6, 1.5: 8, 2.0: 6, 2.5: 7}
+    APOIO EDUCACIONAL                          n=   7  moda 1.5 (43%)  {1.0: 2, 1.5: 3, 2.0: 2}
+    CONTROLE E PROCESSOS INDUSTRIAIS           n= 138  moda 2.5 (96%)  {1.0: 3, 1.5: 2, 2.0: 1, 2.5: 132}
+    DESENVOLVIMENTO EDUCACIONAL E SOCIAL       n=  41  moda 2.0 (37%)  {1.0: 11, 1.5: 9, 2.0: 15, 2.5: 6}
+    GESTAO E NEGOCIOS                          n=  56  moda 1.0 (86%)  {1.0: 48, 1.5: 7, 2.5: 1}
+    INFORMACAO E COMUNICACAO                   n=  83  moda 2.0 (43%)  {1.0: 8, 1.5: 35, 2.0: 36, 2.5: 4}
+    INFRAESTRUTURA                             n=  81  moda 2.5 (59%)  {1.0: 10, 1.5: 4, 2.0: 19, 2.5: 48}
+    MILITAR                                    n=   2  moda 1.5 (50%)  {1.0: 1, 1.5: 1}
+    NAO PREVISTO                               n= 214  moda 1.0 (41%)  {1.0: 87, 1.5: 23, 2.0: 51, 2.5: 53}
+    PRODUCAO ALIMENTICIA                       n=  44  moda 2.5 (55%)  {1.0: 1, 1.5: 5, 2.0: 14, 2.5: 24}
+    PRODUCAO CULTURAL E DESIGN                 n= 121  moda 2.0 (31%)  {1.0: 31, 1.5: 31, 2.0: 37, 2.5: 22}
+    PRODUCAO INDUSTRIAL                        n=  83  moda 2.5 (89%)  {2.0: 9, 2.5: 74}
+    RECURSOS NATURAIS                          n= 103  moda 2.5 (70%)  {1.0: 7, 1.5: 1, 2.0: 23, 2.5: 72}
+    SEGURANCA                                  n=   6  moda 2.5 (100%)  {2.5: 6}
+    TURISMO, HOSPITALIDADE E LAZER             n=  59  moda 1.5 (42%)  {1.0: 11, 1.5: 25, 2.0: 22, 2.5: 1}
+  TECNOLOGIA
+    AMBIENTE E SAUDE                           n=  25  moda 2.5 (36%)  {1.0: 9, 1.5: 1, 2.0: 6, 2.5: 9}
+    APOIO EDUCACIONAL                          n=   1  moda 1.0 (100%)  {1.0: 1}
+    CONTROLE E PROCESSOS INDUSTRIAIS           n=  68  moda 2.5 (87%)  {1.0: 2, 2.0: 7, 2.5: 59}
+    DESENVOLVIMENTO EDUCACIONAL E SOCIAL       n=   6  moda 2.0 (67%)  {1.0: 2, 2.0: 4}
+    GESTAO E NEGOCIOS                          n=  43  moda 1.0 (95%)  {1.0: 41, 1.5: 2}
+    INFORMACAO E COMUNICACAO                   n=  51  moda 2.0 (37%)  {1.0: 11, 1.5: 9, 2.0: 19, 2.5: 12}
+    INFRAESTRUTURA                             n=  35  moda 2.5 (86%)  {1.0: 3, 2.0: 2, 2.5: 30}
+    NAO PREVISTO                               n= 100  moda 1.0 (50%)  {1.0: 50, 1.5: 6, 2.0: 13, 2.5: 31}
+    PRODUCAO ALIMENTICIA                       n=  24  moda 2.5 (100%)  {2.5: 24}
+    PRODUCAO CULTURAL E DESIGN                 n=  32  moda 2.5 (38%)  {1.0: 3, 1.5: 6, 2.0: 11, 2.5: 12}
+    PRODUCAO INDUSTRIAL                        n=  20  moda 2.5 (100%)  {2.5: 20}
+    RECURSOS NATURAIS                          n=  54  moda 2.5 (80%)  {1.0: 2, 1.5: 5, 2.0: 4, 2.5: 43}
+    SEGURANCA                                  n=   8  moda 2.5 (50%)  {1.0: 4, 2.5: 4}
+    TURISMO, HOSPITALIDADE E LAZER             n=  23  moda 1.0 (43%)  {1.0: 10, 1.5: 4, 2.0: 4, 2.5: 5}
+  BACHARELADO
+    AMBIENTE E SAUDE                           n=  42  moda 2.5 (38%)  {1.0: 11, 2.0: 15, 2.5: 16}
+    AMBIENTE, SAUDE E SEGURANCA                n=   7  moda 2.0 (57%)  {1.0: 1, 2.0: 4, 2.5: 2}
+    CIENCIAS HUMANAS                           n=   5  moda 1.0 (100%)  {1.0: 5}
+    CONTROLE E PROCESSOS INDUSTRIAIS           n=  34  moda 2.5 (100%)  {2.5: 34}
+    DESENVOLVIMENTO EDUCACIONAL E SOCIAL       n=  13  moda 1.0 (62%)  {1.0: 8, 2.5: 5}
+    GESTAO E NEGOCIOS                          n=  21  moda 1.0 (100%)  {1.0: 21}
+    INFORMACAO E COMUNICACAO                   n=  32  moda 1.5 (44%)  {1.0: 1, 1.5: 14, 2.0: 4, 2.5: 13}
+    INFRAESTRUTURA                             n=  35  moda 2.5 (97%)  {2.0: 1, 2.5: 34}
+    NAO PREVISTO                               n=  60  moda 2.5 (57%)  {1.0: 12, 1.5: 3, 2.0: 11, 2.5: 34}
+    PRODUCAO ALIMENTICIA                       n=  16  moda 2.5 (81%)  {2.0: 3, 2.5: 13}
+    PRODUCAO CULTURAL E DESIGN                 n=  15  moda 1.5 (53%)  {1.0: 3, 1.5: 8, 2.0: 4}
+    PRODUCAO INDUSTRIAL                        n=  14  moda 2.5 (93%)  {2.0: 1, 2.5: 13}
+    RECURSOS NATURAIS                          n=  57  moda 2.5 (96%)  {1.0: 1, 2.0: 1, 2.5: 55}
+    TURISMO, HOSPITALIDADE E LAZER             n=   4  moda 1.0 (75%)  {1.0: 3, 1.5: 1}
+  ESPECIALIZACAO (LATO SENSU)
+    AMBIENTE E SAUDE                           n=  17  moda 2.5 (53%)  {1.0: 5, 1.5: 2, 2.0: 1, 2.5: 9}
+    AMBIENTE, SAUDE E SEGURANCA                n=  19  moda 1.0 (42%)  {1.0: 8, 1.5: 2, 2.0: 7, 2.5: 2}
+    APOIO EDUCACIONAL                          n=  79  moda 1.0 (100%)  {1.0: 79}
+    CIENCIAS HUMANAS                           n=   6  moda 1.0 (100%)  {1.0: 6}
+    CONTROLE E PROCESSOS INDUSTRIAIS           n=  11  moda 2.5 (73%)  {1.0: 1, 1.5: 2, 2.5: 8}
+    DESENVOLVIMENTO EDUCACIONAL E SOCIAL       n= 171  moda 1.0 (88%)  {1.0: 150, 1.5: 1, 2.0: 19, 2.5: 1}
+    GESTAO E NEGOCIOS                          n=  60  moda 1.0 (98%)  {1.0: 59, 1.5: 1}
+    INFORMACAO E COMUNICACAO                   n=  48  moda 2.5 (35%)  {1.0: 4, 1.5: 16, 2.0: 11, 2.5: 17}
+    INFRAESTRUTURA                             n=  14  moda 2.0 (64%)  {1.0: 2, 2.0: 9, 2.5: 3}
+    NAO PREVISTO                               n= 240  moda 1.0 (89%)  {1.0: 213, 1.5: 4, 2.0: 13, 2.5: 10}
+    PRODUCAO ALIMENTICIA                       n=  25  moda 2.5 (84%)  {1.0: 1, 2.0: 3, 2.5: 21}
+    PRODUCAO CULTURAL E DESIGN                 n=   4  moda 2.0 (75%)  {1.0: 1, 2.0: 3}
+    PRODUCAO INDUSTRIAL                        n=   5  moda 2.5 (100%)  {2.5: 5}
+    RECURSOS NATURAIS                          n=  33  moda 2.5 (64%)  {1.0: 4, 1.5: 1, 2.0: 7, 2.5: 21}
+    SEGURANCA                                  n=   3  moda 2.5 (100%)  {2.5: 3}
+    TURISMO, HOSPITALIDADE E LAZER             n=   8  moda 1.5 (38%)  {1.0: 3, 1.5: 3, 2.0: 1, 2.5: 1}

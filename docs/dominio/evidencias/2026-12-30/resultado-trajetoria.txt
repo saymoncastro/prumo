@@ -1,0 +1,157 @@
+
+==============================================================================
+A1. Fatores de modalidade na planilha B (aba Parâmetros)
+==============================================================================
+valor da MT presencial (D14): R$ 1220.3989
+situação                         MT da Rede   fator*   MT ponderada
+presencial                        1371414.6        1      1371414.6
+EaD financiamento externo           66307.7     0.25        16576.9
+MOOC                                23139.7        0            0.0
+EaD financiamento próprio           72598.3      0.8        58078.7
+* fator usado no denominador que define o valor da MT presencial
+valor unitário aplicado: presencial 1220.3989 | EaD externo 76.2749 (0.0625 do presencial) | EaD próprio 976.3191 (0.8000)
+MOOC: sem chave de preço; valor zero.
+Norma: N2 = 0,25 e 0,80; N3 = 0,25, 0,80 e 0,08 (MOOC).
+
+==============================================================================
+A2. Ciclos de B por classe de contabilização (ano-base 2024)
+==============================================================================
+ciclos: 2322 | alunos: 54826 | MT: 57061.8
+grupo      classe            ciclos   alunos         MT  MT/aluno     valor (R$)
+não FIC    regular              701    29730    53655.6     1.805    59802962.27
+não FIC    retido elegível      418     3634     1859.1     0.512     2193130.64
+não FIC    fora do limite       148      168        0.0     0.000           0.00
+FIC        regular              967    19044     1547.1     0.081      786056.84
+FIC        retido elegível        0        0        0.0     0.000           0.00
+FIC        fora do limite        88     2250        0.0     0.000           0.00
+prazo de jubilamento (DJ - DTC), em dias: não FIC {1095: 1267} | FIC {0: 1055}
+
+==============================================================================
+A3. Quanto vale um retido: MT observada / (intensidade anual x alunos x peso)
+==============================================================================
+regular          ciclos longos:  314 | razão (valor: ciclos): {1.0: 280, 1.5: 34}
+retido elegível  ciclos longos:  413 | razão (valor: ciclos): {0.25: 371, 0.37: 21, 0.38: 21}
+Leitura: regular = 1,00 (1,50 com bônus agro); retido = 0,25 (0,37 ou 0,38 com agro).
+O retido vale um quarto, não metade: metade dos dias e metade da matrícula (RMO-015, RMO-066).
+
+==============================================================================
+A4. Regulares e retidos por tipo (não FIC e FIC), B 2024
+==============================================================================
+tipo                         regulares   retidos    fora % retid.  MT regul.  MT retid. % MT ret.
+FIC                              19044         0    2250    10.6%     1547.1        0.0      0.0%
+Técnico integrado                 9492       697       9     6.9%    28647.0      517.0      1.8%
+Especializacao (lato sensu)       7501       352       1     4.5%     3457.3       53.6      1.5%
+Bacharelado                       4636      1066      71    19.7%     9127.2      571.8      5.9%
+Técnico concomitante              2668       529      17    17.0%     3669.5      228.1      5.9%
+Licenciatura                      1994       378      45    17.5%     5033.9      240.5      4.6%
+Técnico subsequente               1227       162       4    11.9%     1438.0      107.6      7.0%
+Tecnologia                         866        84       6     9.4%      791.2       34.8      4.2%
+Mestrado profissional              673       212       1    24.0%      461.4       46.0      9.1%
+Técnico proeja - integrado         470        93      14    18.5%      874.6       47.6      5.2%
+Mestrado                            70        61       0    46.6%       41.3       12.2     22.8%
+Doutorado                          113         0       0     0.0%       89.2        0.0      0.0%
+Especializacao tecnica              20         0       0     0.0%       25.0        0.0      0.0%
+total: 6052 alunos em ciclos já encerrados (11.0% de 54826); MT desses ciclos: 1859.1 (3.3% da MT)
+
+==============================================================================
+B1. PNP, DadosGerais: ocupação e permanência por tipo e modalidade, 2023-2025 somados
+==============================================================================
+Ifes, matrículas PNP no ano-base 2024: 55050 | alunos em B: 54826
+tipo                               modalidade | Rede: ingr/vaga  mat/ingr    | Ifes: ingr/vaga  mat/ingr    | ingr/vaga por campus da Rede (p25, mediana, p75; n)
+Bacharelado                        presencial |  0.93   4.65 (n=2139)        |  0.95   4.17 (n=124)         | 0.87, 0.96, 1.00; 372
+Bacharelado                        EaD        |  0.90   4.26 (n=35)          | —                            | 0.66, 0.88, 1.00; 7
+Ensino Fundamental I               presencial |  1.13   4.75 (n=15)          | —                            | 1.05, 1.12, 1.27; 5
+Ensino Fundamental II              presencial |  1.20   4.62 (n=18)          | —                            | 1.10, 1.30, 1.35; 6
+Ensino Médio                       presencial |  1.19   3.87 (n=27)          | —                            | 0.95, 1.07, 1.35; 8
+Especialização                     presencial |  0.87   2.93 (n=1518)        |  0.96   2.28 (n=50)          | 0.73, 0.91, 1.00; 255
+Especialização                     EaD        |  0.92   2.23 (n=1079)        |  0.92   3.22 (n=91)          | 0.89, 0.98, 1.00; 229
+Especialização Técnica             EaD        |  0.21   1.16 (n=5)           | —                            | —
+FIC                                presencial |  0.86   1.17 (n=6145)        |  0.89   1.41 (n=117)         | 0.78, 0.91, 0.99; 604
+FIC                                EaD        |  0.76   1.03 (n=3067)        |  0.94   1.10 (n=142)         | 0.77, 0.96, 1.00; 359
+Licenciatura                       presencial |  0.79   4.33 (n=1759)        |  0.86   3.96 (n=45)          | 0.63, 0.82, 0.97; 333
+Licenciatura                       EaD        |  0.93   2.84 (n=444)         |  0.76   2.60 (n=12)          | 0.84, 0.98, 1.01; 94
+Stricto sensu                      presencial |  0.83   3.33 (n=635)         |  1.00   3.29 (n=38)          | 0.84, 0.96, 1.00; 91
+Tecnologia                         presencial |  0.88   3.90 (n=1838)        |  0.78   3.16 (n=18)          | 0.79, 0.94, 1.00; 336
+Tecnologia                         EaD        |  0.88   3.33 (n=125)         |  1.12   2.53 (n=4)           | 0.85, 0.93, 1.00; 35
+Técnico Proeja                     presencial |  0.72   3.42 (n=803)         |  0.89   2.62 (n=13)          | 0.43, 0.70, 0.93; 162
+Técnico concomitante/subsequente   presencial |  0.83   2.93 (n=4891)        |  0.93   2.26 (n=142)         | 0.70, 0.84, 0.96; 477
+Técnico concomitante/subsequente   EaD        |  0.74   2.23 (n=1148)        |  0.94   2.37 (n=10)          | 0.77, 0.94, 1.00; 154
+Técnico integrado                  presencial |  0.98   3.39 (n=5389)        |  1.01   3.27 (n=157)         | 0.96, 0.99, 1.00; 587
+
+==============================================================================
+B1b. PNP, DadosGerais: concluintes por ingressante, presencial, 2023-2025 somados (aproxima a conclusão final, no prazo ou não)
+==============================================================================
+tipo                                   Rede     Ifes
+Bacharelado                            0.29     0.36
+Ensino Fundamental II                  0.82        —
+Ensino Médio                           0.97        —
+Especialização                         0.46     0.47
+FIC                                    0.73     1.01
+Licenciatura                           0.29     0.41
+Stricto sensu                          0.57     0.41
+Tecnologia                             0.31     0.26
+Técnico Proeja                         0.32     0.25
+Técnico concomitante/subsequente       0.39     0.41
+Técnico integrado                      0.70     0.87
+Vale como referência só com ingresso estável; não separa quem conclui no prazo de quem conclui depois.
+
+==============================================================================
+B2. PNP, TaxaEvasao: evasão anual (evadidos / matrículas), 2023-2025 somados
+==============================================================================
+tipo                               modalidade financiamento | Rede         | Ifes         | por campus da Rede (p25, mediana, p75; n)
+Bacharelado                        presencial próprio       |       13.0%  |      14.1%  | 9.3%, 13.3%, 18.1%; 360
+Bacharelado                        EaD        próprio       |        8.5%  |          —  | —
+Ensino Fundamental I               presencial próprio       |        3.5%  |          —  | 2.3%, 3.0%, 4.9%; 5
+Ensino Fundamental II              presencial próprio       |        4.3%  |          —  | 3.0%, 4.5%, 5.4%; 6
+Ensino Médio                       presencial próprio       |        5.2%  |          —  | 3.8%, 5.1%, 6.7%; 8
+Especialização                     presencial próprio       |       18.4%  |      11.4%  | 8.9%, 17.4%, 26.2%; 255
+Especialização                     EaD        próprio       |       18.7%  |      39.8%  | 3.3%, 14.2%, 24.3%; 133
+Especialização                     EaD        externo/MOOC  |       10.6%  |       6.3%  | 1.3%, 6.7%, 16.1%; 139
+FIC                                presencial próprio       |       25.7%  |      17.0%  | 13.6%, 26.6%, 38.3%; 410
+FIC                                presencial externo/MOOC  |       15.2%  |      18.7%  | 8.2%, 15.2%, 26.9%; 400
+FIC                                EaD        próprio       |       18.6%  |      33.2%  | 6.5%, 36.9%, 55.4%; 284
+FIC                                EaD        externo/MOOC  |       12.3%  |       8.8%  | 0.0%, 9.4%, 41.5%; 154
+Licenciatura                       presencial próprio       |       18.0%  |      17.6%  | 13.0%, 19.6%, 25.6%; 336
+Licenciatura                       EaD        próprio       |       13.1%  |      25.0%  | 4.7%, 10.4%, 20.5%; 30
+Licenciatura                       EaD        externo/MOOC  |       12.2%  |      15.9%  | 5.8%, 11.4%, 20.6%; 79
+Stricto sensu                      presencial próprio       |        6.8%  |       6.9%  | 3.2%, 4.9%, 7.8%; 95
+Tecnologia                         presencial próprio       |       19.2%  |      18.4%  | 13.5%, 19.1%, 25.2%; 327
+Tecnologia                         EaD        próprio       |       15.7%  |      27.0%  | 5.9%, 17.9%, 24.8%; 18
+Tecnologia                         EaD        externo/MOOC  |       14.6%  |      16.6%  | 3.4%, 11.7%, 24.5%; 19
+Técnico Proeja                     presencial próprio       |       24.3%  |      32.8%  | 12.1%, 22.5%, 33.8%; 111
+Técnico Proeja                     presencial externo/MOOC  |       20.4%  |      38.7%  | 7.4%, 20.8%, 28.5%; 93
+Técnico concomitante/subsequente   presencial próprio       |       24.8%  |      25.1%  | 19.0%, 27.3%, 34.6%; 482
+Técnico concomitante/subsequente   presencial externo/MOOC  |       15.6%  |      21.9%  | 0.6%, 7.8%, 17.8%; 23
+Técnico concomitante/subsequente   EaD        próprio       |       20.6%  |      29.7%  | 8.4%, 22.1%, 30.5%; 151
+Técnico concomitante/subsequente   EaD        externo/MOOC  |       10.8%  |          —  | 1.5%, 3.1%, 24.1%; 11
+Técnico integrado                  presencial próprio       |        7.8%  |       6.7%  | 5.0%, 7.2%, 9.9%; 578
+Técnico integrado                  presencial externo/MOOC  |        7.4%  |          —  | 4.3%, 7.2%, 10.1%; 18
+programas com mais matrículas: Sem Programa Associado (3385063), MOOC - Aprenda Mais (1335397), MOOC - Outros (868278), Outros Programas (146137), UAB (Universidade Aberta do Brasil) (121002), PARTIUIF (23795)
+
+==============================================================================
+B3. PNP, EficienciaAcademica: desfecho por ciclo (inclui FIC; só por campus)
+==============================================================================
+escopo ano     conclusão     evasão   retenção      IEA
+Rede   2019        48.3%      42.7%       9.0%    53.0%
+Rede   2023        61.1%      33.2%       5.7%    64.8%
+Rede   2024        70.1%      25.5%       4.4%    73.4%
+Rede   2025        76.2%      21.6%       2.1%    77.9%
+Ifes   2019        54.6%      40.1%       5.3%    57.7%
+Ifes   2023        74.0%      22.6%       3.4%    76.6%
+Ifes   2024        68.9%      28.4%       2.7%    70.8%
+Ifes   2025        75.7%      22.8%       1.5%    76.9%
+IEA = conclusão + conclusão/(conclusão+evasão) x retenção (guia PNP 2026). A matriz usa o IEA sem FIC, que este arquivo não permite reconstruir.
+
+==============================================================================
+B4. PNP, SituacaoMatricula: retidos entre os que seguem em curso (inclui FIC e EaD; só por campus)
+==============================================================================
+Rede  2017: 21.0% | 2019: 22.3% | 2021: 46.6% | 2023: 29.1% | 2024: 30.0% | 2025: 24.9%
+Ifes  2017: 17.1% | 2019: 25.4% | 2021: 35.3% | 2023: 17.6% | 2024: 27.1% | 2025: 24.5%
+situações registradas em 2025 (categoria, nome: matrículas):
+   Concluintes  Concluída                 1329382
+   Em curso     Em curso                   699333
+   Evadidos     Abandono                   161600
+   Evadidos     Desligada                  139502
+   Concluintes  Integralizada               12095
+   Evadidos     Transf. externa             11513
+   Evadidos     Transf. interna                86

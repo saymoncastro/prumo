@@ -8,7 +8,7 @@
 | Escopo | Livro de 2025; pasta de participação das matrículas de 2026; verificação externa dos atos e de documentação institucional. Nenhum simulador foi implementado. |
 | Exercícios | Histórico descrito no livro até 2025; caso operacional denominado 2026, com dados de 2024 (elaborado antes de N3); N3 publicada em 12/03/2026, íntegra lida na v1.2.0 e aplicável, no mínimo, à matriz 2027 em diante. |
 | Data da análise e das consultas externas | Consultas em 08/11/2026; auditoria concluída em 09/11/2026; revisão crítica e incorporação de N3 (v1.2.0) em 09/11/2026, America/Sao_Paulo. |
-| Versão | **1.2.2** — 1.2.1 com conciliação PROAD por universo comparável e RMO-075 reclassificada para HIPÓTESE; base: 1.2.0 (revisão crítica e N3) acrescida da distribuição interna publicada pela PROAD (RMO-075, L-28), 09/11/2026; preserva IDs e o histórico das versões 1.0.0 e 1.1.0. |
+| Versão | **1.3.0** — 30/12/2026: releitura de N3 nos critérios de peso, de retidos e de modalidade; ligação com a metodologia vigente da PNP; blocos **Revisão 1.3.0** em RMO-009 a 015, 068 e 073, sem alterar IDs nem regras operacionais ([parâmetros de oferta](parametros-de-oferta.md), [trajetória e coortes](trajetoria-e-coortes.md)). Base: 1.2.2 — 1.2.1 com conciliação PROAD por universo comparável e RMO-075 reclassificada para HIPÓTESE; base: 1.2.0 (revisão crítica e N3) acrescida da distribuição interna publicada pela PROAD (RMO-075, L-28), 09/11/2026; preserva IDs e o histórico das versões 1.0.0 e 1.1.0. |
 | Situação | N3 lida integralmente; regra operacional de produção da MT (RMO-066) reproduz 100% dos ciclos de B e de C5, divergindo do texto de N2/N3 (L-24); homologações institucionais e definição de %ME (L-25) pendentes. |
 | Responsável pela análise | v1.0.0–1.1.0: agente Codex; v1.2.0: Claude (revisão crítica), a pedido do projeto Prumo/Ifes. |
 | Responsável pela validação de domínio | Não indicado. Recomenda-se responsável pela matriz no Ifes e, nas questões nacionais, Comissão Paritária/Setec/Forplan. |
@@ -64,7 +64,7 @@ Manter os IDs RMO ao revisar. Registrar nova versão, fonte, exercício e efeito
 
 ### 0.3. Consulta rápida, versão e resultado da auditoria complementar
 
-**Estado ativo: versão 1.2.2** (a 1.2.0 descrita neste parágrafo, acrescida das revisões 1.2.1 e 1.2.2 registradas no campo Versão acima: distribuição interna da PROAD, RMO-075 e L-28). As versões [1.0.0](evidencias/2026-11-08/matriz-orcamentaria-v1.0.0.md) e [1.1.0](evidencias/2026-11-09/matriz-orcamentaria-v1.1.0.md) integrais foram preservadas para comparação. A v1.2.0 acrescenta blocos **Revisão 1.2.0** nas RMO afetadas, sem apagar o entendimento anterior, cria RMO-066–074, F-28–29, V-12–13 e L-24–27, e atualiza §§ 13.1 e 14 a partir da [revisão crítica](revisao-critica-regras-prumo.md) e da íntegra de N3. A descrição original foi preservada por assunto e ID; correções e variantes estão no catálogo e nos acréscimos identificados. O [relatório complementar](auditoria-complementar-matriz-orcamentaria.md) registra antes/depois, tentativas, limitações e resultado individual das lacunas. A aprovação aritmética de B não prova conformidade de B com N2 nem com N3.
+**Estado ativo: versão 1.3.0** (a 1.2.0 descrita neste parágrafo, acrescida das revisões 1.2.1 e 1.2.2 registradas no campo Versão acima: distribuição interna da PROAD, RMO-075 e L-28; e da 1.3.0, de 30/12/2026, que acrescenta blocos **Revisão 1.3.0** a nove RMO e não cria nem reclassifica regra). A [cópia integral da 1.2.2](evidencias/2026-12-30/matriz-orcamentaria-v1.2.2.md) foi preservada. As versões [1.0.0](evidencias/2026-11-08/matriz-orcamentaria-v1.0.0.md) e [1.1.0](evidencias/2026-11-09/matriz-orcamentaria-v1.1.0.md) integrais foram preservadas para comparação. A v1.2.0 acrescenta blocos **Revisão 1.2.0** nas RMO afetadas, sem apagar o entendimento anterior, cria RMO-066–074, F-28–29, V-12–13 e L-24–27, e atualiza §§ 13.1 e 14 a partir da [revisão crítica](revisao-critica-regras-prumo.md) e da íntegra de N3. A descrição original foi preservada por assunto e ID; correções e variantes estão no catálogo e nos acréscimos identificados. O [relatório complementar](auditoria-complementar-matriz-orcamentaria.md) registra antes/depois, tentativas, limitações e resultado individual das lacunas. A aprovação aritmética de B não prova conformidade de B com N2 nem com N3.
 
 | Assunto | RMO | Consulta / situação de implementação |
 |---|---|---|
@@ -614,6 +614,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 **Auditoria 1.1.0:** Alteração rastreada no [relatório complementar](auditoria-complementar-matriz-orcamentaria.md#mudanças-nas-regras). Ver também §§ 6.6–6.8, 13.1 e 14; nenhuma extensão automática a N3.
 
 
+**Revisão 1.3.0:** N3 repete o texto de N2: mesmas quatro faixas por número de laboratórios "previstos para cada curso técnico conforme Catálogo Nacional de Cursos Técnicos - CNCT 2022" e mesma "Divisão dos Pesos". A pendência "N3 pendentes" desta regra está resolvida quanto ao texto. O peso de cada curso é dado de cadastro: N2 e N3 listam "Peso do Curso (baseado em levantamento efetuado pela Comissão de Pesos e Bonificação)". A contagem de ambientes no CNCT público reproduz o cadastro C6 em 78% (só itens "Laboratório") ou 95% (todo ambiente especializado, exceto biblioteca) de 134 cursos técnicos; os pesos do Ifes 2026 coincidem com C6 nas 72 combinações de curso e tipo comparáveis. Não há edição do CNCT de 2022; a fotografia usada pela Comissão não foi identificada. Ver [parâmetros de oferta](parametros-de-oferta.md), §§ 4.1 e 6.
+
 <a id="rmo-010"></a>
 
 #### RMO-010 — Piso de peso para oferta integrada
@@ -652,6 +654,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 
 **Auditoria 1.1.0:** Alteração rastreada no [relatório complementar](auditoria-complementar-matriz-orcamentaria.md#mudanças-nas-regras). Ver também §§ 6.6–6.8, 13.1 e 14; nenhuma extensão automática a N3.
 
+
+**Revisão 1.3.0:** N3 mantém o piso ("Cursos integrados terão no mínimo Peso 1,5"). Na planilha derivada por curso do Ifes 2026, nenhuma das 25 linhas de técnico integrado tem peso inferior a 1,5; Administração e Portos valem 1,5 no integrado e 1,0 no concomitante e no subsequente. N3 mantém também "Cursos Proeja: Peso 2,5": 5 de 5 linhas de técnico Proeja do Ifes, inclusive habilitação que vale 1,0 no subsequente.
 
 <a id="rmo-011"></a>
 
@@ -694,6 +698,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 
 **Revisão 1.2.0:** Inferindo o fator agro livremente (1 ou 1,5) com RO-MT, o bônus aparece **exclusivamente** em 117 ciclos de 13 cursos agrários (Agronomia, Técnico em Agropecuária, Agricultura, Agroindústria, Florestas, Zootecnia, Pesca, Aquicultura; Engenharias de Pesca e de Aquicultura; Zootecnia; Cafeicultura; Ciências Agrárias). Esse conjunto é proposto como cadastro agro de referência do Ifes 2026, a homologar. B!L universal permanece irrelevante para AC [T-R04].
 
+**Revisão 1.3.0:** N3 mantém a Etapa 3 (bônus de agropecuária) e define a marcação como dado de cadastro da mesma Comissão. Em C6, aba de 2027, a marcação recai sobre 16 cursos técnicos e 10 tecnólogos, quase todos do eixo Recursos Naturais; Mineração e Geologia não recebem. O eixo não decide: a marcação é por curso. Ver [parâmetros de oferta](parametros-de-oferta.md), § 4.4.
+
 <a id="rmo-012"></a>
 
 #### RMO-012 — Peso final de pós-graduação stricto sensu
@@ -732,6 +738,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 
 **Auditoria 1.1.0:** Alteração rastreada no [relatório complementar](auditoria-complementar-matriz-orcamentaria.md#mudanças-nas-regras). Ver também §§ 6.6–6.8, 13.1 e 14; nenhuma extensão automática a N3.
 
+
+**Revisão 1.3.0:** N3 mantém "Peso 2,5 mais bonificação de 50% = Peso 3,75". C6 (PLOA 2025): 185 de 186 linhas de mestrado e doutorado; Ifes 2026: 17 de 17.
 
 <a id="rmo-013"></a>
 
@@ -774,6 +782,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 
 **Revisão 1.2.0:** N3 confirma EAD com financiamento externo = 25% e próprio = 80% da matrícula presencial e **acrescenta MOOC = 8%** (CMTM08). Ver RMO-067. C5 (pré-N3) fecha F com 25% (RMO-063).
 
+**Revisão 1.3.0:** Conferência direta em B, aba Parâmetros: o valor da matrícula presencial resulta de um denominador com EaD externo a 0,25, MOOC a zero e EaD próprio a 0,8 (matrícula total da Rede: 1.371.415 presencial, 66.308 EaD externo, 23.140 MOOC, 72.598 EaD próprio). O valor unitário aplicado ao EaD externo, porém, é `=D14*E10/4`, isto é, 6,25% do presencial. A diferença entre o fator do denominador (0,25) e o do valor unitário (0,0625) é a anomalia de RMO-040. Para 2027 em diante, os fatores de N3 são 1; 0,8; 0,25; 0,08.
+
 <a id="rmo-014"></a>
 
 #### RMO-014 — Carga horária de referência e excesso de PPC
@@ -815,6 +825,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 
 **Revisão 1.2.0:** A prática de 2026 usa **CH = min(CHC, CHM)** em ciclos ≥ 365 dias e **CHM** em ciclos curtos (o texto de N2/N3 escreve CHM e CHC, respectivamente). B tem 81 ciclos longos com CHC < CHM, 55 deles com MT > 0, todos reproduzidos com o mínimo. L-12 resolvida operacionalmente (RMO-066).
 
+**Revisão 1.3.0:** A carga reconhecida observada por tipo coincide com os catálogos: no Ifes 2026, 34 de 34 linhas de técnico concomitante e subsequente usam a carga mínima do CNCT e 6 de 6 de tecnologia, a do CNCST. As 25 linhas de integrado usam 3.000, 3.100 ou 3.200 h conforme a habilitação, escala da Resolução CNE/CEB nº 6/2012, art. 27, revogada em 2021; as normas vigentes fixam piso único de 3.000 h. Proeja integrado usa 2.400 h (Decreto nº 5.840/2006, art. 4º). Mestrado (360 h) e doutorado não têm norma de origem. Ver [parâmetros de oferta](parametros-de-oferta.md), § 4.2.
+
 <a id="rmo-015"></a>
 
 #### RMO-015 — Ciclo regular, retenção e limite temporal descritos
@@ -855,6 +867,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 
 
 **Revisão 1.2.0:** A elegibilidade de retidos é governada pela data de jubilamento importada (R/DJ): não FIC com DJ = DTC + 1.095 dias; FIC com DJ = DTC, portanto retido FIC vale zero. Ver RMO-073; L-13 resolvida operacionalmente.
+
+**Revisão 1.3.0:** N3 mantém as duas reduções para ciclos encerrados: `DACP5 = ((DFP1P - DIP1P) + 1) ÷ 2` e `MECHDA = FECHDA x QTM1P x 50%`, e o limite de três anos. O retido vale, portanto, **25%** da intensidade anual, não 50%. Em B, 413 de 413 ciclos longos encerrados e ainda elegíveis têm razão 0,25 entre a MT e o produto de intensidade, alunos e peso (0,375 com bônus agro). Em 2024, 3.634 alunos do Ifes nessa condição geraram 1.859,1 de MT (3,3% do total). A contabilização tem dois degraus (100%, 25%, zero), sem redução progressiva. Ver [trajetória e coortes](trajetoria-e-coortes.md), § 4.
 
 <a id="rmo-016"></a>
 
@@ -2851,6 +2865,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 
 **Nível de confiança:** alta para 2026.
 
+**Revisão 1.3.0:** A fórmula de origem foi lida no guia da PNP de 2026: IEA = conclusão + [conclusão ÷ (conclusão + evasão)] × retenção, por ciclo, com as matrículas dos ciclos previstos para terminar no ano anterior ao ano-base. Como conclusão, evasão e retenção somam 1, a expressão é algebricamente igual a conclusão ÷ (conclusão + evasão), a forma observada em C5. Não há divergência entre a definição da PNP e a usada na matriz, salvo a exclusão de qualificação profissional. Ver [trajetória e coortes](trajetoria-e-coortes.md), § 5.
+
 <a id="rmo-069"></a>
 
 #### RMO-069 — Valor marginal de cruzar uma faixa de Qualidade
@@ -3020,6 +3036,8 @@ Nas tabelas abaixo, **c** significa ciclo; **g**, grupo de classificação/curso
 **Situação da validação:** confirmada em B e C5.
 
 **Nível de confiança:** alta para 2026.
+
+**Revisão 1.3.0:** Sobre a entrada QTM ("Matrículas Ativas no Período Analisado"): os 54.826 alunos de B equivalem a 99,6% das 55.050 matrículas atendidas que a PNP registra para o Ifes em 2024, e em C5 a contagem "Matriz" de cada campus é igual ou pouco inferior à soma de em curso, concluintes e evadidos. A QTM observada é a matrícula atendida da PNP, com quem concluiu ou evadiu durante o ano (confiança média). A PNP, por sua vez, não tem jubilamento: o retido segue contando como matrícula enquanto estiver em curso, e o guia de 2026 registra que em FIC "não é prevista a retenção de alunos", coerente com DJ = DTC. Ver [trajetória e coortes](trajetoria-e-coortes.md), §§ 4.3 e 5.
 
 <a id="rmo-074"></a>
 
@@ -3249,6 +3267,8 @@ Orçamento abrangido, ação e grupo de natureza de despesa são dimensões dist
 
 ## 8. Particularidades por tipo de oferta
 
+> **Ver também (30/12/2026, v1.3.0):** [Parâmetros de oferta](parametros-de-oferta.md) consolida, por tipo de curso, peso, carga horária reconhecida, modalidade e intensidade anual, separa os critérios da PNP e correlaciona os pesos com o CNCT e o CNCST. [Trajetória e coortes](trajetoria-e-coortes.md) consolida a contabilização ao longo do ciclo, os indicadores de fluxo da PNP e o modelo de coortes. O que esses documentos confirmaram está resumido nos blocos **Revisão 1.3.0** das RMO-009 a 015, 068 e 073.
+
 | Oferta | Tratamento documentado | Observação em B e limites para aplicar |
 |---|---|---|
 | Técnico concomitante/subsequente | Peso e carga segundo cadastro; qualificadores de ciclo e modalidade de A. | Tipo TECNICO em I e oferta específica em M. Nenhuma fórmula de peso em função de M na pasta. Não há base para declarar uma destas ofertas sempre superior à outra. |
@@ -3416,6 +3436,7 @@ Defasagem observada: `ano-base educacional 2024 → elaboração não identifica
 | Versão | Mudança e alcance |
 |---|---|
 | 1.0.0 —08/11/2026 | Primeira consolidação:60RMO,23 famílias,22 lacunas;49.583 fórmulas declaradas conferidas. Mantida como base histórica de comparação desta auditoria. |
+| 1.3.0 — 30/12/2026 | Fechamento de fontes para a caracterização paramétrica das ofertas e a trajetória acadêmica. Nove RMO (009–015, 068, 073) com bloco **Revisão 1.3.0**: N3 repete os critérios de peso, de bônus e de retidos de N2; retido a 25% conferido em 413 ciclos; fatores de modalidade de B conferidos nas fórmulas; carga reconhecida por tipo ligada aos catálogos e às normas do CNE; fórmula do IEA da PNP lida; QTM identificada com a matrícula atendida. Nenhuma RMO criada, removida ou reclassificada; nenhuma fórmula operacional alterada. Detalhe em [parâmetros de oferta](parametros-de-oferta.md) e [trajetória e coortes](trajetoria-e-coortes.md); cópia da 1.2.2 preservada. |
 | 1.2.2 — 09/11/2026 | Segundo parecer externo: conciliação PROAD por universo comparável (o "0,4%" incluía unidade de piso; 21 campi consolidados a −1,75%); RMO-075 reclassificada para HIPÓTESE; L-28 e § 13.1 ajustadas. Distinção entre meta legal, limiar orçamentário e meta pactuada registrada nas revisões (RPE-09). |
 | 1.2.1 — 09/11/2026 | Distribuição interna publicada pela PROAD (C8): RMO-075, L-28; L-15 e L-25 atualizadas; RMO-043/058 com bloco "Revisão 1.2.1"; capacidade de distribuição interna passa a CONDICIONAL. Parecer externo incorporado nas revisões (degraus como consequência, valores como potencial). |
 | 1.2.0 — 09/11/2026 | Revisão crítica independente ([revisão](revisao-critica-regras-prumo.md)) e íntegra de N3. 22 RMO com bloco **Revisão 1.2.0**; RMO-060 reclassificada; RMO-066–074 criadas; F-28–29, V-12–13, § 6.9; L-01, L-02, L-06, L-10, L-12 e L-13 resolvidas no alcance indicado; L-24–27 abertas; 13 testes novos (32 no total). Nenhum dado ou fórmula das planilhas alterado. [Cópia integral da v1.1.0](evidencias/2026-11-09/matriz-orcamentaria-v1.1.0.md). |

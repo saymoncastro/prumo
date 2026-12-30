@@ -1,0 +1,89 @@
+==============================================================================
+E1. Matrícula total por aluno-ano em regime pleno, sem evasão e com ocupação integral
+==============================================================================
+oferta                                               peso  intensidade   MT/aluno-ano R$ ref./aluno-ano MT/matríc. atendida
+Técnico integrado, 3.200 h, 3 anos, peso 2,5         2.50        1.333           3.33             4064               3.33
+Licenciatura, 3.200 h, 4 anos, peso 2,5              2.50        1.000           2.50             3049               2.50
+Bacharelado, 3.600 h, 5 anos, peso 2,5               2.50        0.900           2.25             2744               2.25
+Técnico subsequente, 1.200 h, 1,5 ano, peso 1,5      1.50        1.000           1.50             1828               1.12
+Tecnólogo, 2.400 h, 3 anos, peso 1,5                 1.50        1.000           1.50             1829               1.50
+Mestrado, 360 h, 2 anos, peso 3,75                   3.75        0.225           0.84             1028               0.84
+Especialização, 360 h, 1 ano, peso 1,5               1.50        0.450           0.67              822               0.67
+aluno-ano = presença média no ano. Matrícula atendida (PNP) = quem esteve ativo em ao menos um dia do ano;
+num curso de 3 semestres com ingresso semestral, 4 coortes tocam o mesmo ano e a razão por matrícula cai.
+R$ ao preço de 2026, presencial. Diferenças na 3ª casa vêm do ano bissexto de 2040.
+
+==============================================================================
+E2. Rampa de uma oferta nova: técnico subsequente, 2 ambientes (peso 1,5), 1.200 h,
+    3 semestres, 40 ingressantes por semestre, início em 2027/1, sem evasão
+==============================================================================
+ano    exercício*      M       MT     valor R$   turmas   docentes
+2027         2029     80     90.2       110036        2        3.3
+2028         2030    160    179.7       219339        3        5.0
+2029         2031    160    179.9       219605        3        5.0
+2030         2032    160    180.0       219672        3        5.0
+* exercício que lê o ano-base, pela prática de 2026 (ano-base + 2).
+M conta quem esteve ativo em algum dia do ano: em regime são 4 coortes no ano (160), não os 120 simultâneos.
+
+==============================================================================
+E3. Ampliar ou melhorar? Oferta existente: técnico subsequente, peso 1,5, 1.200 h, 3 semestres,
+    40 vagas por semestre. Partida com parâmetros da ordem dos observados na Rede (2023-2025).
+==============================================================================
+cenário (regime pleno)              ingr.       M retid.       MT  MTret    valor R$ concl.  evad.      ME     IEA  doc20  doc.
+partida                                66     131     13    138.8    4.9      169438     37     30   130.8   54.2%    6.5   5.0
+A. +20 vagas/semestre (2ª turma)      100     196     20    208.3    7.3      254157     55     45   196.2   54.2%    9.8  10.0
+                                      MT +50.0% | valor +84719 R$ | concluintes +50.0% | docentes +5.0
+B. ocupação 0,83 -> 0,95               76     150     15    158.9    5.6      193935     42     34   149.7   54.2%    7.5   5.0
+                                      MT +14.5% | valor +24497 R$ | concluintes +14.5% | docentes +0.0
+C. evasão semestral 16% -> 10%         66     139     16    145.5    6.0      177599     45     21   139.3   67.3%    7.0   5.0
+                                      MT +4.8% | valor +8161 R$ | concluintes +23.0% | docentes +0.0
+D. conclusão no prazo 60% -> 80%       66     124      7    136.4    2.4      166452     38     28   124.3   56.8%    6.2   5.0
+                                      MT -1.8% | valor -2986 R$ | concluintes +3.6% | docentes +0.0
+B + C + D                              76     150      9    163.1    3.4      199072     54     22   150.2   70.2%    7.5   5.0
+                                      MT +17.5% | valor +29635 R$ | concluintes +45.8% | docentes +0.0
+Na partida: evasão anual no conceito da PNP (evadidos / matrículas atendidas) = 22.7%.
+doc20 = docentes equivalentes que a ME presencial comporta à RAP 20. doc. = docentes para as turmas em andamento (premissa: 12 h de aula/semana).
+
+==============================================================================
+E4. O mesmo retido em cada medida: 100 ingressantes, técnico subsequente, peso 1,5, 1.200 h, 3 semestres
+==============================================================================
+ano           M em fluxo  retidos       MT  MT ret.   ME (PNP)   concluem     evadem
+2027      100.0    100.0      0.0    150.1      0.0      100.0        0.0       19.0
+2028       81.0     81.0      0.0     60.5      0.0       81.0       53.9       11.0
+2029       16.0      0.0     16.0      6.0      6.0       16.0        8.7        2.5
+2030        4.9      0.0      4.9      1.8      1.8        4.9        2.6        0.8
+2031        1.5      0.0      1.5      0.6      0.6        1.5        0.8        0.2
+2032        0.4      0.0      0.4      0.0      0.0        0.4        0.2        0.1
+2033        0.1      0.0      0.1      0.0      0.0        0.1        0.1        0.0
+desfecho do ciclo (PNP): conclusão 59.6% | evasão 31.6% | retenção 8.8% | IEA 65.3% (= conclusão / (conclusão + evasão))
+Nos anos em que o ciclo já terminou, cada retido vale 1/4 da intensidade na MT e 1 inteiro na ME da PNP.
+
+==============================================================================
+E5. Modalidade: a mesma oferta do E2 em regime pleno
+==============================================================================
+presencial     MT   179.7 | valor R$    219339 | ME que entra na RAP presencial  160.0
+ead_proprio    MT   179.7 | valor R$    175471 | ME que entra na RAP presencial    0.0
+ead_externo    MT   179.7 | valor R$     54835 | ME que entra na RAP presencial    0.0
+Fatores de N3. A MT não muda; muda o valor. EaD não entra na RAP presencial.
+
+==============================================================================
+E6. A mesma pergunta do E3 com partida calibrada ao Ifes: técnico concomitante e subsequente presencial,
+    2023-2025. Alvos: ocupação 0,93; evasão anual 25,1%; concluintes por ingressante 0,41 a 0,47;
+    matrículas por ingressante 2,26 (PNP); 15,5% dos alunos em ciclos já encerrados (planilha B, 2024)
+==============================================================================
+obtido na partida: evasão anual 25.2% | concluintes por ingressante 0.46 | matrículas por ingressante 2.14 | retidos 15.4% das matrículas
+sem a parcela de retidos, outra combinação ajusta os três agregados da PNP igualmente bem (4 semestres, 70% no prazo):
+   evasão anual 25.3% | concluintes por ingressante 0.44 | matrículas por ingressante 2.22 | retidos 6.7% das matrículas
+   Agregados não identificam a trajetória: é preciso dado por ciclo.
+cenário (regime pleno)              ingr.       M retid.       MT  MTret    valor R$ concl.  evad.      ME     IEA  doc20  doc.
+partida calibrada                      74     159     24    162.3    9.1      198039     34     40   159.4   46.1%    8.0   5.0
+A. +20 vagas/semestre (2ª turma)      112     239     37    243.4   13.7      297058     51     60   239.1   46.1%   12.0  10.0
+                                      MT +50.0% | valor +99019 R$ | concluintes +50.0% | docentes +5.0
+B. ocupação 0,93 -> 1,00               80     171     26    174.5    9.8      212945     37     43   171.4   46.1%    8.6   5.0
+                                      MT +7.5% | valor +14906 R$ | concluintes +7.5% | docentes +0.0
+C. evasão semestral 13% -> 9%          74     167     28    167.8   10.4      204767     39     35   167.1   53.4%    8.4   5.0
+                                      MT +3.4% | valor +6728 R$ | concluintes +14.4% | docentes +0.0
+D. conclusão no prazo 45% -> 65%       74     151     16    159.0    5.8      194000     40     35   150.5   53.7%    7.5   5.0
+                                      MT -2.0% | valor -4039 R$ | concluintes +15.6% | docentes +0.0
+B + C + D                              80     169     19    176.3    7.1      215210     49     31   168.7   61.8%    8.4   5.0
+                                      MT +8.7% | valor +17171 R$ | concluintes +42.2% | docentes +0.0

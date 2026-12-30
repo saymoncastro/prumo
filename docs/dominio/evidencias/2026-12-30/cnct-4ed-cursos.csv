@@ -1,0 +1,219 @@
+eixo_tecnologico;area_tecnologica;denominacao;carga_horaria_minima_h;laboratorios_itens;laboratorios_itens_no_plural;outros_ambientes
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Agente Comunitário de Saúde;1200;2;0;salas
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Análises Clínicas;1200;4;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Citopatologia;1200;2;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Cuidados de Idosos;800;2;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Dependência Química;1200;2;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Enfermagem;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Equipamentos Biomédicos;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Estética;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Farmácia;1200;4;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Gerência em Saúde;1200;1;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Hemoterapia;1200;6;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Imagem Pessoal;800;2;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Imobilizações Ortopédicas;1200;2;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Massoterapia;1200;2;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Necropsia;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Nutrição e Dietética;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Óptica;1200;4;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Optometria;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Órteses e Próteses;1200;4;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Podologia;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Prótese Dentária;1200;2;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Radiologia;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Registros e Informações em Saúde;1200;1;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Saúde Bucal;1200;3;0;
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Terapias Holísticas;1200;0;0;salas salas
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Veterinária;1000;2;0;unidades
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Técnico em Vigilância em Saúde;1200;1;0;
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Técnico em Controle Ambiental;1200;3;0;equipamentos equipamentos
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Técnico em Meio Ambiente;1200;1;0;equipamentos
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Técnico em Meteorologia;1000;2;1;estacao
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Técnico em Reciclagem;1200;2;0;
+Controle e Processos Industriais;Eletrônica e Automação;Técnico em Automação Industrial;1200;10;0;
+Controle e Processos Industriais;Eletrônica e Automação;Técnico em Eletroeletrônica;1200;7;0;
+Controle e Processos Industriais;Eletrônica e Automação;Técnico em Eletromecânica;1200;10;0;
+Controle e Processos Industriais;Eletrônica e Automação;Técnico em Eletrônica;1200;4;0;
+Controle e Processos Industriais;Eletrônica e Automação;Técnico em Instrumentação Industrial;1200;8;0;planta
+Controle e Processos Industriais;Eletrônica e Automação;Técnico em Mecatrônica;1200;13;0;
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção Aeronáutica em Aviônicos;1200;5;0;
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção Aeronáutica em Célula;1200;15;0;
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção Aeronáutica em Grupo Motopropulsor;1200;4;0;
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção Automotiva;1200;6;0;oficina oficina oficina oficina oficina
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção de Máquinas Industriais;1200;16;0;
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção de Máquinas Navais;1200;10;0;
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção de Máquinas Pesadas;1200;16;0;
+Controle e Processos Industriais;Manutenção e Operação;Técnico em Manutenção de Sistemas Metroferroviários;1200;19;0;
+Controle e Processos Industriais;Metalmecânica;Técnico em Fabricação Mecânica;1200;8;0;softwares
+Controle e Processos Industriais;Metalmecânica;Técnico em Ferramentaria;1200;11;0;
+Controle e Processos Industriais;Metalmecânica;Técnico em Fundição;1200;10;2;
+Controle e Processos Industriais;Metalmecânica;Técnico em Mecânica;1200;12;0;
+Controle e Processos Industriais;Metalmecânica;Técnico em Mecânica de Precisão;1200;8;0;
+Controle e Processos Industriais;Metalmecânica;Técnico em Metalurgia;1200;12;2;
+Controle e Processos Industriais;Metalmecânica;Técnico em Metrologia;1200;8;0;
+Controle e Processos Industriais;Metalmecânica;Técnico em Soldagem;1200;10;0;
+Controle e Processos Industriais;Sistemas de Energia;Técnico em Eletrotécnica;1200;7;0;
+Controle e Processos Industriais;Sistemas de Energia;Técnico em Refrigeração e Climatização;1200;7;0;
+Controle e Processos Industriais;Sistemas de Energia;Técnico em Sistemas a Gás;1200;5;0;
+Controle e Processos Industriais;Sistemas de Energia;Técnico em Sistemas de Energia Renovável;1200;12;0;
+Desenvolvimento Educacional e Social;Gestão Educacional;Técnico em Alimentação Escolar;1200;2;0;refeitorio
+Desenvolvimento Educacional e Social;Gestão Educacional;Técnico em Arquivo;1200;2;0;
+Desenvolvimento Educacional e Social;Gestão Educacional;Técnico em Biblioteconomia;800;2;0;brinquedoteca
+Desenvolvimento Educacional e Social;Gestão Educacional;Técnico em Infraestrutura Escolar;1200;4;0;
+Desenvolvimento Educacional e Social;Gestão Educacional;Técnico em Secretaria Escolar;800;2;0;
+Desenvolvimento Educacional e Social;Intervenção Social;Técnico em Desenvolvimento Comunitário;800;1;0;
+Desenvolvimento Educacional e Social;Intervenção Social;Técnico em Produção de Materiais Didáticos Bilíngues em Libras/Língua Portuguesa;1200;3;0;
+Desenvolvimento Educacional e Social;Intervenção Social;Técnico em Tradução e Interpretação de Libras;1200;2;0;sala
+Desenvolvimento Educacional e Social;Intervenção Social;Técnico em Treinamento e Instrução de Cães-Guias;1200;2;0;canil area clinica veiculos
+Desenvolvimento Educacional e Social;Tecnologia, Inovação e Práticas Laboratoriais;Técnico em Brinquedoteca;800;1;0;atelies atelies atelies sucatoteca brinquedoteca
+Desenvolvimento Educacional e Social;Tecnologia, Inovação e Práticas Laboratoriais;Técnico em Laboratório de Ciências da Natureza;800;4;0;espaco
+Desenvolvimento Educacional e Social;Tecnologia, Inovação e Práticas Laboratoriais;Técnico em Multimeios Didáticos;1200;2;0;sala sala espaco
+Gestão e Negócios;Comercial;Técnico em Comércio;800;1;0;
+Gestão e Negócios;Comercial;Técnico em Comércio Exterior;800;1;0;
+Gestão e Negócios;Comercial;Técnico em Marketing;800;1;0;
+Gestão e Negócios;Comercial;Técnico em Seguros;800;1;0;
+Gestão e Negócios;Comercial;Técnico em Transações Imobiliárias;800;1;0;
+Gestão e Negócios;Comercial;Técnico em Vendas;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Administração;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Condomínio;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Cooperativismo;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Logística;800;1;0;acervo
+Gestão e Negócios;Gerencial;Técnico em Qualidade;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Recursos Humanos;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Secretariado;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Serviços Jurídicos;800;1;0;
+Gestão e Negócios;Gerencial;Técnico em Serviços Públicos;800;1;0;
+Gestão e Negócios;Operações Financeiras;Técnico em Contabilidade;800;1;0;
+Gestão e Negócios;Operações Financeiras;Técnico em Finanças;800;1;0;
+Informação e Comunicação;Desenvolvimento de Sistemas;Técnico em Computação Gráfica;1000;2;0;
+Informação e Comunicação;Desenvolvimento de Sistemas;Técnico em Desenvolvimento de Sistemas;1200;1;0;
+Informação e Comunicação;Desenvolvimento de Sistemas;Técnico em Informática;1200;2;0;
+Informação e Comunicação;Desenvolvimento de Sistemas;Técnico em Informática para Internet;1000;1;0;
+Informação e Comunicação;Desenvolvimento de Sistemas;Técnico em Programação de Jogos Digitais;1000;2;0;
+Informação e Comunicação;Infraestrutura de Informação e Comunicação;Técnico em Manutenção e Suporte em Informática;1000;2;0;
+Informação e Comunicação;Infraestrutura de Informação e Comunicação;Técnico em Redes de Computadores;1000;2;0;
+Informação e Comunicação;Infraestrutura de Informação e Comunicação;Técnico em Telecomunicações;1200;3;0;
+Infraestrutura;Construção de Obras;Técnico em Carpintaria;1200;2;0;oficinas
+Infraestrutura;Construção de Obras;Técnico em Desenho de Construção Civil;1200;3;1;
+Infraestrutura;Construção de Obras;Técnico em Edificações;1200;6;3;
+Infraestrutura;Construção de Obras;Técnico em Estradas;1200;5;0;
+Infraestrutura;Construção de Obras;Técnico em Saneamento;1200;4;0;
+Infraestrutura;Mensuração Espacial e Volumétrica;Técnico em Agrimensura;1200;6;0;
+Infraestrutura;Mensuração Espacial e Volumétrica;Técnico em Geodésia e Cartografia;1200;4;0;
+Infraestrutura;Mensuração Espacial e Volumétrica;Técnico em Geoprocessamento;1200;4;0;
+Infraestrutura;Mensuração Espacial e Volumétrica;Técnico em Hidrologia;1200;5;0;
+Infraestrutura;Operações de Transporte;Técnico Aeroportuário;1000;2;0;
+Infraestrutura;Operações de Transporte;Técnico em Portos;1000;1;0;
+Infraestrutura;Operações de Transporte;Técnico em Trânsito;1000;4;0;
+Infraestrutura;Operações de Transporte;Técnico em Transporte Aquaviário;1000;3;0;
+Infraestrutura;Operações de Transporte;Técnico em Transporte de Cargas;1000;1;0;
+Infraestrutura;Operações de Transporte;Técnico em Transporte Metroferroviário;1200;3;2;simulador
+Infraestrutura;Operações de Transporte;Técnico em Transporte Rodoviário;1000;2;0;
+Produção Alimentícia;;Técnico em Agroindústria;1000;5;0;
+Produção Alimentícia;;Técnico em Alimentos;1200;2;1;planta
+Produção Alimentícia;;Técnico em Cervejaria;1200;2;1;planta
+Produção Alimentícia;;Técnico em Confeitaria;800;3;0;
+Produção Alimentícia;;Técnico em Panificação;800;2;0;
+Produção Alimentícia;;Técnico em Viticultura e Enologia;1200;2;1;unidade
+Produção Cultural e Design;Comunicação Midiática;Técnico em Multimídia;800;3;0;
+Produção Cultural e Design;Comunicação Midiática;Técnico em Processos Fotográficos;800;2;0;sala
+Produção Cultural e Design;Comunicação Midiática;Técnico em Produção de Áudio e Vídeo;1200;1;0;estudio almoxarifado
+Produção Cultural e Design;Comunicação Midiática;Técnico em Publicidade;800;1;0;
+Produção Cultural e Design;Comunicação Midiática;Técnico em Rádio e Televisão;1000;1;0;estudio estudio sala
+Produção Cultural e Design;Design;Técnico em Cenografia;800;3;0;
+Produção Cultural e Design;Design;Técnico em Design de Calçados;800;2;0;oficinas
+Produção Cultural e Design;Design;Técnico em Design de Embalagens;800;2;0;oficina oficinas
+Produção Cultural e Design;Design;Técnico em Design de Interiores;1200;2;0;
+Produção Cultural e Design;Design;Técnico em Design de Joias;800;3;0;
+Produção Cultural e Design;Design;Técnico em Design de Moda;800;1;0;atelie estudio
+Produção Cultural e Design;Design;Técnico em Design de Móveis;800;3;0;
+Produção Cultural e Design;Design;Técnico em Design Gráfico;1000;2;0;
+Produção Cultural e Design;Design;Técnico em Estilismo e Coordenação de Moda;800;2;0;atelie sala
+Produção Cultural e Design;Design;Técnico em Fabricação de Instrumentos Musicais;800;1;0;oficina
+Produção Cultural e Design;Design;Técnico em Figurino Cênico;800;2;0;sala
+Produção Cultural e Design;Design;Técnico em Modelagem do Vestuário;800;6;0;
+Produção Cultural e Design;Design;Técnico em Produção de Moda;800;3;0;sala estudio
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Artesanato;800;0;0;atelie
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Artes Circenses;1200;3;0;
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Artes Visuais;1200;1;0;atelie espaco espacos
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Canto;1000;1;0;
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Composição e Arranjo;1200;2;0;
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Conservação e Restauro;1200;1;0;atelie
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Dança;1200;3;0;
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Instrumento Musical;1200;1;0;estudio
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Museologia;1200;2;0;
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Paisagismo;1000;3;0;
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Produção Cultural;800;1;0;
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Regência;1000;2;0;estudio
+Produção Cultural e Design;Manifestações Artísticas;Técnico em Teatro;1000;1;0;salas oficina oficina
+Produção Industrial;Manufatura;Técnico em Construção Naval;1200;6;0;oficina
+Produção Industrial;Manufatura;Técnico em Móveis;1200;9;0;
+Produção Industrial;Manufatura;Técnico em Planejamento e Controle da Produção;800;1;0;
+Produção Industrial;Manufatura;Técnico em Processamento da Madeira;1200;6;0;
+Produção Industrial;Manufatura;Técnico em Processos Gráficos;1200;5;1;
+Produção Industrial;Materiais;Técnico em Cerâmica;1200;4;0;
+Produção Industrial;Materiais;Técnico em Plásticos;1200;5;2;
+Produção Industrial;Materiais;Técnico em Vidros;1200;5;0;
+Produção Industrial;Química;Técnico em Açúcar e Álcool;1200;4;0;
+Produção Industrial;Química;Técnico em Biocombustíveis;1200;4;0;
+Produção Industrial;Química;Técnico em Biotecnologia;1200;4;0;
+Produção Industrial;Química;Técnico em Celulose e Papel;1200;3;0;
+Produção Industrial;Química;Técnico em Curtimento;1200;5;0;
+Produção Industrial;Química;Técnico em Petróleo e Gás;1200;5;0;
+Produção Industrial;Química;Técnico em Petroquímica;1200;5;0;
+Produção Industrial;Química;Técnico em Química;1200;5;0;softwares
+Produção Industrial;Têxtil e Vestuário;Técnico em Calçados;1200;7;0;
+Produção Industrial;Têxtil e Vestuário;Técnico em Joalheria;1200;4;0;
+Produção Industrial;Têxtil e Vestuário;Técnico em Têxtil;1200;4;0;
+Produção Industrial;Têxtil e Vestuário;Técnico em Vestuário;1200;6;0;tecidoteca
+Recursos Naturais;Mineração e Extração;Técnico em Geologia;1200;4;0;
+Recursos Naturais;Mineração e Extração;Técnico em Mineração;1200;3;0;
+Recursos Naturais;Pesca e Aquicultura;Técnico em Aquicultura;1000;4;0;unidade unidade
+Recursos Naturais;Pesca e Aquicultura;Técnico em Pesca;1000;3;0;unidade
+Recursos Naturais;Pesca e Aquicultura;Técnico em Recursos Pesqueiros;1000;4;0;unidade unidade
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Agricultura;1200;6;0;unidades
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Agroecologia;1200;5;0;unidades unidades
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Agronegócio;1200;1;0;
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Agropecuária;1200;3;0;unidades
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Apicultura;1200;2;0;unidades
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Cafeicultura;1200;2;0;unidade unidade unidade
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Fruticultura;1200;1;0;unidade unidade
+Recursos Naturais;Produção Agrícola e Pecuária;Técnico em Zootecnia;1200;2;0;unidades
+Recursos Naturais;Silvicultura;Técnico em Florestas;1200;3;0;
+Segurança;;Técnico em Defesa Civil;800;7;0;programas
+Segurança;;Técnico em Prevenção e Combate a Incêndio;1000;6;0;centro
+Segurança;;Técnico em Segurança do Trabalho;1200;5;0;
+Turismo, Hospitalidade e Lazer;Acolhimento e Hospedagem;Técnico em Hospedagem;800;3;0;
+Turismo, Hospitalidade e Lazer;Apoio técnico a eventos;Técnico em Eventos;800;1;0;
+Turismo, Hospitalidade e Lazer;Atividades Turísticas;Técnico em Agenciamento de Viagem;800;1;0;programas aplicativos
+Turismo, Hospitalidade e Lazer;Atividades Turísticas;Técnico em Guia de Turismo;800;1;0;sites equipamentos
+Turismo, Hospitalidade e Lazer;Recreação e Sociabilidade;Técnico em Lazer;800;2;0;
+Turismo, Hospitalidade e Lazer;Serviços de Gastronomia;Técnico em Gastronomia;800;2;0;
+Turismo, Hospitalidade e Lazer;Serviços de Gastronomia;Técnico em Serviços de Restaurante e Bar;800;2;0;
+Militar;Combate Aéreo;Técnico em Bombeiro Aeronáutico;1200;3;0;centro
+Militar;Combate Aéreo;Técnico em Comunicações Aeronáuticas;1200;5;0;
+Militar;Combate Aéreo;Técnico em Controle de Tráfego Aéreo;1200;4;0;
+Militar;Combate Aéreo;Técnico em Desenho Militar;1200;2;0;
+Militar;Combate Aéreo;Técnico em Eletricidade e Instrumentos Aeronáuticos;1200;6;0;ferramentaria
+Militar;Combate Aéreo;Técnico em Equipamentos de Voo;1200;6;0;ferramentaria torre
+Militar;Combate Aéreo;Técnico em Estrutura e Pintura de Aeronaves;1200;5;0;
+Militar;Combate Aéreo;Técnico em Fotointeligência;1200;1;0;
+Militar;Combate Aéreo;Técnico em Guarda e Segurança;1200;1;0;areas equipamentos
+Militar;Combate Aéreo;Técnico em Informações Aeronáuticas;1200;4;0;
+Militar;Combate Aéreo;Técnico em Material Bélico;1200;5;0;
+Militar;Combate Aéreo;Técnico em Mecânica de Aeronaves;1200;1;0;
+Militar;Combate Aéreo;Técnico em Suprimento;1200;2;0;
+Militar;Combate Naval;Técnico em Comunicações Navais;1200;6;0;
+Militar;Combate Naval;Técnico em Controle de Tráfego Aéreo;1200;4;0;
+Militar;Combate Naval;Técnico em Estrutura e Pintura de Aeronaves;1200;5;0;
+Militar;Combate Naval;Técnico em Hidrografia;1200;5;0;
+Militar;Combate Naval;Técnico em Manobras e Equipamentos de Convés;1200;3;0;oficina simuladores
+Militar;Combate Naval;Técnico em Material Bélico;1200;5;0;
+Militar;Combate Naval;Técnico em Mergulho;1200;1;0;embarcacoes equipamentos instalacoes piscina simulador tanques
+Militar;Combate Naval;Técnico em Operação de Radar;1200;1;0;simuladores
+Militar;Combate Naval;Técnico em Operação de Sonar;1200;2;0;simuladores
+Militar;Combate Naval;Técnico em Operações de Engenharia Militar;1200;0;0;areas equipamentos
+Militar;Combate Naval;Técnico em Preparação Física e Desportiva Militar;1200;2;0;areas sala
+Militar;Combate Naval;Técnico em Sensores de Aviação;1200;2;0;simuladores
+Militar;Combate Naval;Técnico em Sinais Navais;1200;3;0;
+Militar;Combate Naval;Técnico em Sinalização Náutica;1200;4;0;

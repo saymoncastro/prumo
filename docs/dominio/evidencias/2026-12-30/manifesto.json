@@ -1,0 +1,231 @@
+{
+  "consulta": "2026-12-30",
+  "timezone": "America/Sao_Paulo",
+  "finalidade": "Evidências de docs/dominio/parametros-de-oferta.md, docs/dominio/trajetoria-e-coortes.md e docs/analises/prumo-simulador-parametrico-proposta.md.",
+  "arquivos": [
+    {
+      "id": "K1",
+      "arquivo": "cnct-4ed-cursos.csv",
+      "origem": "Derivado do CSV oficial do Catálogo Nacional de Cursos Técnicos, obtido em 30/12/2026 pelo navegador em https://cnct.mec.gov.br (menu Downloads, 'Catálogo em CSV'; serviço /cnct-api/csv-catalogo/).",
+      "edicao_declarada": "4ª Edição, 2020 (versão vigente), conforme a página 'Todas as Edições' do portal; versões do portal F 1.105.2 / B 1.104.2",
+      "original_sha256": "d3634a5f6539451905791d5bb693b7143eb925660f8e1d8f582873c7502d5e1d",
+      "original_bytes": 982991,
+      "original_versionado": true,
+      "sha256": "bd1493d88da4e5fcc920643f039c6b98f8a1cda2659bb902ced3bce44a63c0eb",
+      "bytes": 19679,
+      "condicao": "218 linhas de curso, 215 denominações distintas (três cursos militares aparecem em duas áreas). Colunas derivadas: eixo, área, denominação, CH mínima e contagens extraídas do campo 'Infraestrutura Mínima'. 'laboratorios_itens' conta as linhas que começam por 'Laboratório', 'Laboratórios' ou pela grafia 'Labotarório' do original; 'laboratorios_itens_no_plural' conta quantas dessas estão no plural; 'outros_ambientes' lista a primeira palavra, sem acento, de cada linha que não é biblioteca nem laboratório. O texto integral dos campos não foi copiado.",
+      "original": {
+        "arquivo": "cnct-catalogo-oficial-2026-12-30.csv",
+        "sha256": "ab7cb7acc10f9452750b30978d94fa2c632b5c7d8597c0cd83dc1ea5584454d6",
+        "bytes": 939967,
+        "condicao": "Arquivo gravado pelo botão 'Catálogo em CSV' do portal em 30/12/2026, em ISO-8859-1. A resposta do serviço lida no navegador estava em UTF-8 (982.991 bytes, SHA-256 d3634a5f6539451905791d5bb693b7143eb925660f8e1d8f582873c7502d5e1d). derivar_catalogo.py aplicado a este arquivo reproduz cnct-4ed-cursos.csv byte a byte."
+      }
+    },
+    {
+      "id": "K2",
+      "arquivo": "cncst-4ed-cursos.csv",
+      "origem": "Derivado do CSV oficial do Catálogo Nacional de Cursos Superiores de Tecnologia, obtido em 30/12/2026 pelo navegador em https://cncst.mec.gov.br (serviço /cncst-api/csv-catalogo/).",
+      "edicao_declarada": "4ª edição, aprovada pela Portaria MEC nº 514, de 04/06/2024; a página inicial informava 'Alteração de conteúdo em 17/11/2026'; versão do serviço 0.113.1",
+      "original_sha256": "8d16741154a0c25e7a8362d133e74aa852a92612f2f5e22153f13eaa8495be8a",
+      "original_bytes": 676063,
+      "original_versionado": true,
+      "sha256": "487dec06036b0b04178003d7360201ad3532f45490f9b8466d326cd02b593eff",
+      "bytes": 15230,
+      "condicao": "153 cursos. Mesmas colunas de K1, mais o código Cine Brasil, que não é chave única (128 códigos para 153 cursos).",
+      "original": {
+        "arquivo": "cncst-catalogo-oficial-2026-12-30.csv",
+        "sha256": "ab9fd66a9959c979f8069c256ad601f2efb14a4274d96090315f8bde8b770572",
+        "bytes": 649632,
+        "condicao": "Arquivo gravado pelo botão 'Catálogo em CSV' do portal do CNCST em 30/12/2026, em ISO-8859-1, fornecido pelo usuário. A resposta do serviço lida no navegador estava em UTF-8 (676.063 bytes). derivar_catalogo.py aplicado a este arquivo reproduz cncst-4ed-cursos.csv byte a byte."
+      }
+    },
+    {
+      "id": "C6",
+      "arquivo": "../2026-11-08/cadastro-publico.xlsx",
+      "sha256": "040f1b7d3bcc987d1468798696d4bc4c2525d17465fccf08c3d37e28eea100b0",
+      "condicao": "Já registrado no manifesto de 08/11/2026. Novo uso: a aba 'Cópia de PLOA 2027' passou a ser lida com os pesos 1,5 e 2,5 recuperados das datas 01/05/2026 e 02/05/2026 em que a planilha os converteu. A recuperação é corroborada por 72 de 72 pesos do Ifes 2026 com par nessa aba. Proveniência e homologação da aba continuam não comprovadas."
+    },
+    {
+      "id": "B2",
+      "arquivo": "matriz-cursos-ifes-2026.xlsx",
+      "versionado": false,
+      "origem": "Fornecido pelo usuário em 30/12/2026. Planilha derivada 'Matriz Orçamentária Ifes 2026: cursos e impacto', aba Cursos, 276 linhas por curso, tipo e modalidade; declara como fonte a aba CICLOS de B, base 2024.",
+      "sha256": "82840f01def8274680eaed67bb11c936c4324a7cd48933cfc1f1dfacc6694954",
+      "bytes": 28251,
+      "condicao": "Não pública; não entra no Git. Totais conferem com B: 54.826 alunos e 57.061,75 de MT. A coluna 'Labs (ref.)' foi inferida do peso, conforme a nota da própria planilha, e por isso não é evidência independente do número de laboratórios."
+    },
+    {
+      "id": "SCRIPT",
+      "arquivo": "reproduzir_parametros_oferta.py",
+      "sha256": "e1121a68d5b8cb30391d47b05c91470b167123c030564e924f70a2024edbfb86",
+      "condicao": "Somente leitura; biblioteca padrão; não é código de produto. Sem argumentos usa apenas K1, K2 e C6. Com --matriz-ifes acrescenta as seções que dependem de B2."
+    },
+    {
+      "id": "RESULTADO",
+      "arquivo": "resultado-parametros-oferta.txt",
+      "sha256": "29898961f95bc45cf73d97280a72dfbe4cc9a2cc8159223595da9429ce793efb",
+      "condicao": "Saída do script sem --matriz-ifes. Os números do Ifes citados no documento vêm da execução com B2 e não estão neste arquivo."
+    },
+    {
+      "id": "TABELA",
+      "arquivo": "parametros-oferta.json",
+      "condicao": "Tabela de referência por tipo de curso em formato estruturado, com classificação e evidência por valor. Insumo para especificação, não cadastro homologado."
+    },
+    {
+      "id": "DERIVAR",
+      "arquivo": "derivar_catalogo.py",
+      "sha256": "6b43ca999090624e9d1cacea940f6315875a1c7f0787b72e45c8aa6531ff1879",
+      "condicao": "Deriva a tabela enxuta a partir do CSV oficial do CNCT ou do CNCST. Somente leitura."
+    },
+    {
+      "id": "P146",
+      "arquivo": "pnp-fec-portaria-146-2021.csv",
+      "sha256": "dc98bab3e4f2149a6cd1be88096ef43b3e73eed49404016b5368e4356a0b1614",
+      "bytes": 32440,
+      "origem": "Anexo II da Portaria Setec/MEC nº 146, de 25/03/2021, lido em https://www.in.gov.br/en/web/dou/-/portaria-n-146-de-25-de-marco-de-2021-310597431 em 30/12/2026.",
+      "condicao": "492 linhas (tipo de curso, eixo, curso, fator de esforço), estruturadas por agente auxiliar a partir da página do DOU. Todos os nomes de curso foram localizados no texto extraído da portaria; cinco valores conferidos por amostra. Uma linha (Libras, licenciatura) traz '-' no lugar do valor, como no original."
+    },
+    {
+      "id": "G26",
+      "arquivo": "Guia_PNP.pdf",
+      "versionado": false,
+      "url": "https://pnp-ccv.github.io/guiapnp/assets/files/Guia_PNP.pdf",
+      "sha256": "a25bdaca08d4896fb08245624d5d59f6aa10a89bafd0b2c8fe6e32f52ed8d1e6",
+      "bytes": 34188676,
+      "condicao": "Guia da PNP, 809 páginas, baixado em 30/12/2026 de espelho público do guia on-line; cita a Portaria Setec nº 11/2026. Não versionado pelo tamanho. O endereço oficial pnp.mec.gov.br/guiapnp recusa acesso automatizado. Usado para as fichas de matrícula, matrícula equivalente, evasão, conclusão, retenção, eficiência, RAP presencial e percentuais legais, e para as situações de matrícula."
+    },
+    {
+      "id": "B",
+      "arquivo": "6ª Fase - Participação matrículas totais 2026 IFES - cópia.xlsx",
+      "versionado": false,
+      "sha256": "7f62a6ebcf6fac12a7b63805e6f936a68469d2e13e3f71759c7d550cb5de5d33",
+      "condicao": "Planilha original da matriz do Ifes 2026, já registrada na fonte canônica. Não pública. Novo uso: fórmulas de modalidade da aba Parâmetros e contabilização dos 2.322 ciclos."
+    },
+    {
+      "id": "PNP",
+      "arquivo": "indicadores-gestao/",
+      "versionado": false,
+      "condicao": "Exportação de Indicadores de Gestão da PNP, 2017-2025, 93 MB, pública e não versionada. Arquivos usados: DadosGerais, TaxaEvasao, EficienciaAcademica e SituacaoMatricula. Há cópia idêntica (mesmos SHA-256 em DadosGerais, TaxaEvasao, EficienciaAcademica e SituacaoMatricula) na pasta OneDrive 'Ifes/Indicadores Cefor' do usuário. Nenhuma das duas contém microdados."
+    },
+    {
+      "id": "SCRIPT-T",
+      "arquivo": "reproduzir_trajetoria.py",
+      "sha256": "950ae0f5cdf38cbc7d66a0defd23eb1c5258b0a05951fe1e330b5b0e866b7421",
+      "condicao": "Somente leitura. Exige B e a exportação da PNP, nenhuma versionada."
+    },
+    {
+      "id": "RESULTADO-T",
+      "arquivo": "resultado-trajetoria.txt",
+      "sha256": "ed575d36b20e3b10e6ee0e249b41a99b0ebdbdff16df1ca347ec2ea4aff4c3b8",
+      "condicao": "Saída de reproduzir_trajetoria.py com B e a PNP. Só agregados."
+    },
+    {
+      "id": "SCRIPT-C",
+      "arquivo": "simular_coortes_exemplos.py",
+      "sha256": "06b8cad77faebb18bde95318e2eb8fec8b4500534d337cab08295eb73f9cb002",
+      "condicao": "Demonstração do modelo conceitual de coortes; não é o motor do produto. Sem dependências. Com --matriz, confere a função de matrícula total contra B: 2.322 de 2.322 ciclos a quatro casas."
+    },
+    {
+      "id": "RESULTADO-C",
+      "arquivo": "resultado-coortes-exemplos.txt",
+      "sha256": "180ae42dea8197d9f9fddb29d632f973cf4d7d5db24a4f2da657ac03111a4a59",
+      "condicao": "Saída de simular_coortes_exemplos.py sem argumentos."
+    },
+    {
+      "id": "V122",
+      "arquivo": "matriz-orcamentaria-v1.2.2.md",
+      "sha256": "11dc92ee5cdcd28b520873497e76a41b6a01c70ff5e02bb52268f15c6c91a74b",
+      "condicao": "Cópia integral da fonte canônica antes da revisão 1.3.0."
+    },
+    {
+      "id": "K2-2006",
+      "arquivo": "catalogo_nacional_superior_tec_20.pdf",
+      "versionado": false,
+      "sha256": "9dcd0c4db262bdde9d5115cd5b85a62423b101ffc168ee4bcbecef94c0711380",
+      "bytes": 4467218,
+      "origem": "Fornecido pelo usuário em 30/12/2026.",
+      "condicao": "Catálogo Nacional de Cursos Superiores de Tecnologia, 1ª edição, dezembro de 2006, 180 páginas. Não é a edição vigente (4ª, 2024). Lido por extração de texto: 94 cursos com carga mínima e 'infra-estrutura recomendada'. Usado só para comparação histórica."
+    },
+    {
+      "id": "MICRODADOS",
+      "versionado": false,
+      "obtido": false,
+      "enderecos": [
+        "https://dadosabertos.mec.gov.br/images/conteudo/pnp/2023/microdados_eficiencia_academica_2023.csv",
+        "https://dadosabertos.mec.gov.br/images/conteudo/pnp/2023/microdados_matriculas_2023.csv"
+      ],
+      "catalogo": "https://dados.gov.br/dados/conjuntos-dados/plataforma-nilo-pecanha-pnp---microdados-eficiencia-academica e ...--microdados-matriculas (PNP 2024, ano-base 2023, 2ª versão, arquivos alterados em 14 e 18/02/2025)",
+      "condicao": "Endereços lidos na API pública do dados.gov.br em 30/12/2026. O servidor dos arquivos responde 403 com desafio de verificação a acesso por script e pelo navegador automatizado. Não baixados."
+    }
+  ],
+  "limites": [
+    "Os portais dos catálogos recusam acesso por script (resposta 403 de proteção contra automação). Os CSV do CNCT e do CNCST foram baixados pelo navegador em 30/12/2026 e estão versionados; as tabelas derivadas se refazem a partir deles byte a byte.",
+    "As portarias citam 'CNCT 2022'. O portal não lista edição com esse ano: a vigente é a 4ª, de 2020, atualizada no próprio portal. A fotografia usada pela Comissão de Pesos e Bonificação não foi identificada.",
+    "A contagem de laboratórios é uma leitura automática de texto livre. Itens no plural, grafias variantes e ambientes que não se chamam laboratório exigem interpretação; por isso o script testa três variantes.",
+    "Parte das normas foi lida por agente auxiliar; a coluna 'leitura' de normas_consultadas distingue o que foi conferido no texto extraído do que foi apenas relatado.",
+    "Os microdados da PNP por ciclo e o guia metodológico de 2020 não foram obtidos: dadosabertos.mec.gov.br recusou acesso automatizado.",
+    "O cadastro homologado da Comissão de Pesos e Bonificação não foi localizado. C6 é cadastro público não homologado."
+  ],
+  "normas_consultadas": [
+    {
+      "norma": "Portaria Setec/MEC nº 146/2021, arts. 2º, 3º, 5º e 7º e Anexos",
+      "url": "https://www.in.gov.br/en/web/dou/-/portaria-n-146-de-25-de-marco-de-2021-310597431",
+      "leitura": "texto extraído conferido"
+    },
+    {
+      "norma": "Portaria MEC nº 1.162/2018, arts. 1º e 2º",
+      "url": "https://www.in.gov.br/en/web/dou/-/portaria-no-1-162-de-9-de-novembro-de-2018-49743560",
+      "leitura": "texto extraído conferido"
+    },
+    {
+      "norma": "Resolução CNE/CEB nº 6/2012, arts. 27 e 28 (revogada pela CNE/CP nº 1/2021)",
+      "url": "https://www.gov.br/mec/pt-br/cne/pdf/resolucoes-do-cne/ceb/2012/rceb006_12.pdf",
+      "leitura": "texto extraído conferido"
+    },
+    {
+      "norma": "Resolução CNE/CP nº 1/2021, art. 26 (revogada pela CNE/CP nº 2/2026)",
+      "url": "https://www.gov.br/mec/pt-br/cne/pdf/resolucoes-do-cne/cp/2021/rcp001_21.pdf",
+      "leitura": "relatada por agente auxiliar"
+    },
+    {
+      "norma": "Resolução CNE/CP nº 2, de 11/11/2026, arts. 29, 30 e 71 a 75",
+      "url": "https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp002_26.pdf",
+      "leitura": "texto extraído conferido"
+    },
+    {
+      "norma": "Decreto nº 5.840/2006, art. 4º",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5840.htm",
+      "leitura": "extração automática; conferir visualmente antes de citação formal"
+    },
+    {
+      "norma": "Resolução CNE/CES nº 2/2007, quadro anexo",
+      "url": "https://www.gov.br/mec/pt-br/cne/pdf/normas-classificadas-por-assunto/carga-horaria/res_cne_ces_002_18062007.pdf",
+      "leitura": "texto extraído conferido"
+    },
+    {
+      "norma": "Resolução CNE/CES nº 4/2009, quadro anexo",
+      "url": "https://www.gov.br/mec/pt-br/cne/pdf/resolucoes-do-cne/ces/2009/rces004_09.pdf",
+      "leitura": "relatada por agente auxiliar"
+    },
+    {
+      "norma": "Resolução CNE/CP nº 4/2024, art. 14, § 1º",
+      "url": "https://www.gov.br/mec/pt-br/cne/pdf/resolucoes-do-cne/cp/2024/rcp004_24.pdf",
+      "leitura": "relatada por agente auxiliar"
+    },
+    {
+      "norma": "Resolução CNE/CES nº 4, de 10/12/2026, art. 4º, I (substitui a CNE/CES nº 1/2018)",
+      "url": "https://abmes.org.br/arquivos/legislacoes/legislacoes-2026-12-14-a1fa2b42.pdf",
+      "leitura": "texto extraído conferido, em cópia do DOU"
+    },
+    {
+      "norma": "Resolução CNE/CES nº 7/2017 (stricto sensu): não fixa carga horária",
+      "url": "https://www.gov.br/mec/pt-br/cne/pdf/resolucoes-do-cne/ces/2017/rces007_17.pdf",
+      "leitura": "relatada por agente auxiliar"
+    },
+    {
+      "norma": "Decreto nº 5.154/2004, art. 3º, § 1º",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5154.htm",
+      "leitura": "extração automática; conferir visualmente antes de citação formal"
+    }
+  ]
+}
