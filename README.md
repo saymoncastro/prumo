@@ -32,9 +32,11 @@ Se dois documentos divergirem sobre o que o produto é, vale a visão de produto
 
 | Documento | Papel |
 |---|---|
-| [docs/dominio/matriz-orcamentaria.md](docs/dominio/matriz-orcamentaria.md) | Fonte canônica da Matriz Orçamentária da Rede Federal, v1.2.2. Dossiê de auditoria e rastreabilidade, não especificação |
+| [docs/dominio/matriz-orcamentaria.md](docs/dominio/matriz-orcamentaria.md) | Fonte canônica da Matriz Orçamentária da Rede Federal, v1.3.0. Dossiê de auditoria e rastreabilidade, não especificação |
 | [docs/dominio/revisao-critica-regras-prumo.md](docs/dominio/revisao-critica-regras-prumo.md) | Revisão independente das regras. Contém as regras estratégicas de produto (RPE-01 a RPE-11) |
 | [docs/dominio/auditoria-complementar-matriz-orcamentaria.md](docs/dominio/auditoria-complementar-matriz-orcamentaria.md) | Histórico da v1.1.0 |
+| [docs/dominio/parametros-de-oferta.md](docs/dominio/parametros-de-oferta.md) | Caracterização paramétrica de uma oferta (30/12/2026): peso, carga reconhecida, modalidade e intensidade anual por tipo de curso; critérios da Matriz separados dos da PNP; correlação com o CNCT e o CNCST. Complementa a fonte canônica sem alterar RMOs |
+| [docs/dominio/trajetoria-e-coortes.md](docs/dominio/trajetoria-e-coortes.md) | Trajetória acadêmica (30/12/2026): contabilização na matriz ao longo do ciclo (retido a 25% por três anos), indicadores de fluxo vigentes da PNP, dados disponíveis para parâmetros de referência e modelo conceitual de coortes |
 
 ### Dados e fontes
 
@@ -54,6 +56,7 @@ Se dois documentos divergirem sobre o que o produto é, vale a visão de produto
 | [Estudo da PNP](docs/analises/prumo-pnp-inteligencia-comparativa-exploratoria.md) | Série longitudinal da Rede: o que é comparável, o que não é, e quatro achados. |
 | [Concepção do produto](docs/analises/concepcao-produto-2026-11/README.md) (12 e 13/11, três rodadas) | Proposta de produto, experiência, arquitetura, mapa de specs e primeiro produto utilizável; estrela-guia na matriz, capacidade e projeção longitudinal; mesa nos dois sentidos, com desafio da Reitoria, contribuição do curso e pauta de decisões; protótipo conceitual com dados reais de dois campi. Proposta, não visão vigente |
 | [Acompanhamento e governança do pacto](docs/analises/prumo-acompanhamento-governanca-pacto.md) (18/11) | O PRUMO continua depois do pacto: três ritmos de governança, execução separada de resultado, simular de novo só com motivo, pacto versionado. Incorporado à visão (§ 4.5) |
+| [Simulador paramétrico de ofertas](docs/analises/prumo-simulador-parametrico-proposta.md) (30/12) | Proposta conceitual: oferta genérica, de catálogo ou existente como uma só entidade; origem de cada parâmetro (homologado, estimado, informado); matrícula total por aluno-ano; exemplos de ampliar × melhorar; esboço de interface. Proposta, não visão vigente |
 
 ### Provas de conceito
 
@@ -96,6 +99,9 @@ Os passos abaixo dependem de arquivos locais não versionados:
 | `docs/dominio/evidencias/2026-11-10/reproduzir_estudo_pnp.py` | A mesma exportação |
 | Testes em [tests/auditoria_matriz/](tests/auditoria_matriz/README.md) | Planilha da matriz e arquivos JSON de referência |
 | `docs/dominio/evidencias/2026-11-09/reproduzir_revisao_critica.py` | Planilha da matriz |
+| `docs/dominio/evidencias/2026-12-30/reproduzir_parametros_oferta.py` | Nada além do repositório; com `--matriz-ifes`, a planilha derivada da matriz por curso |
+| `docs/dominio/evidencias/2026-12-30/simular_coortes_exemplos.py` | Nada |
+| `docs/dominio/evidencias/2026-12-30/reproduzir_trajetoria.py` | Planilha da matriz e `indicadores-gestao/` |
 
 ## Convenções
 

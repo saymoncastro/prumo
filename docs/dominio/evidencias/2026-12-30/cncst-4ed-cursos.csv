@@ -1,0 +1,154 @@
+eixo_tecnologico;area_tecnologica;denominacao;carga_horaria_minima_h;laboratorios_itens;laboratorios_itens_no_plural;outros_ambientes;cine_brasil
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Tecnologia em Estética e Cosmética;2000;6;0;clinica-escola;1012E01
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Tecnologia em Gestão Ambiental;1600;2;0;;0712G01
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Tecnologia em Gestão de Recursos Hídricos;1600;1;0;;0732G01
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Tecnologia em Gestão de Resíduos Sólidos;1600;5;0;;0712G02
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Tecnologia em Gestão Hospitalar;2400;1;0;;0413G11
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Tecnologia em Oftálmica;2400;6;0;centro;0914O01
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Tecnologia em Podologia;1600;3;0;clinica-escola;0915P01
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Tecnologia em Radiologia;2400;6;0;;0914R01
+Ambiente e Saúde;Proteção e Reabilitação de Ecossistemas;Tecnologia em Saneamento Ambiental;1600;3;0;;0712S01
+Ambiente e Saúde;Gestão e Promoção da Saúde e Bem-Estar;Tecnologia em Sistemas Biomédicos;2400;8;0;;0714S01
+Controle e Processos Industriais;Eletrônica e Automação;Tecnologia em Automação Industrial;2400;6;0;;0714A01
+Controle e Processos Industriais;Eletrônica e Automação;Tecnologia em Eletrônica Industrial;2400;3;0;;0714E01
+Controle e Processos Industriais;Sistemas de Energia;Tecnologia em Eletrotécnica Industrial;2400;4;0;;0713E01
+Controle e Processos Industriais;Sistemas de Energia;Tecnologia em Energias Renováveis;2000;6;0;;0713E02
+Controle e Processos Industriais;Metalmecânica;Tecnologia em Fabricação Mecânica;2400;7;0;;0715F01
+Controle e Processos Industriais;Sistemas de Energia;Tecnologia em Gestão de Energia e Eficiência Energética;2400;4;0;;0713S01
+Controle e Processos Industriais;Manutenção e Operação;Tecnologia em Manutenção de Aeronaves;2400;6;0;oficinas;0716M01
+Controle e Processos Industriais;Manutenção e Operação;Tecnologia em Manutenção Industrial;2400;6;0;;0715M01
+Controle e Processos Industriais;Metalmecânica;Tecnologia em Mecânica de Precisão;2400;7;0;;0715M02
+Controle e Processos Industriais;Eletrônica e Automação;Tecnologia em Mecatrônica Industrial;2400;5;0;;0714M01
+Controle e Processos Industriais;Sistemas de Energia;Tecnologia em Refrigeração e Climatização;2400;8;0;;0713R01
+Controle e Processos Industriais;Manutenção e Operação;Tecnologia em Sistemas Automotivos;2400;5;0;oficina oficina oficina;0716S01
+Controle e Processos Industriais;Sistemas de Energia;Tecnologia em Sistemas Elétricos;2400;5;0;;0713S01
+Controle e Processos Industriais;Metalmecânica;Tecnologia em Soldagem;2400;6;0;;0715S01
+Desenvolvimento Educacional e Social;Tecnologia, Inovação e Práticas Laboratoriais;Tecnologia em Design Educacional;2000;3;0;ambientes;0188P01
+Desenvolvimento Educacional e Social;Intervenção Social;Tecnologia em Educação Social;2000;2;0;ambientes;0188P01
+Desenvolvimento Educacional e Social;Gestão Educacional;Tecnologia em Processos Escolares;2000;2;0;ambientes;0111P01
+Gestão e Negócios;Comercial;Tecnologia em Comércio Exterior;1600;1;0;;0413C01
+Gestão e Negócios;Gerencial;Tecnologia em Comunicação Institucional;1600;1;0;;0414R01
+Gestão e Negócios;Comercial;Tecnologia em Gestão Comercial;1600;1;0;;0416G01
+Gestão e Negócios;Gerencial;Tecnologia em Gestão da Qualidade;1600;2;0;;0413G02
+Gestão e Negócios;Gerencial;Tecnologia em Gestão de Cooperativas;1600;1;0;;0413G04
+Gestão e Negócios;Comercial;Tecnologia em Gestão de Negócios Imobiliários;1600;1;0;;0416N01
+Gestão e Negócios;Gerencial;Tecnologia em Gestão de Recursos Humanos;1600;1;0;;0413G07
+Gestão e Negócios;Gerencial;Tecnologia em Gestão de Serviços Judiciais e Notariais;1600;1;0;;0421S01
+Gestão e Negócios;Operações Financeiras;Tecnologia em Gestão Financeira;1600;1;0;;0412G01
+Gestão e Negócios;Gerencial;Tecnologia em Gestão Pública;1600;1;0;;0413G12
+Gestão e Negócios;Gerencial;Tecnologia em Logística;1600;1;0;;0413L01
+Gestão e Negócios;Comercial;Tecnologia em Marketing;1600;1;0;;0414M01
+Gestão e Negócios;Gerencial;Tecnologia em Processos Gerenciais;1600;1;0;;0413G05
+Gestão e Negócios;Gerencial;Tecnologia em Secretariado;1600;1;0;;0415S01
+Informação e Comunicação;Desenvolvimento de Sistemas;Tecnologia em Agrocomputação;2400;9;0;;0681A01
+Informação e Comunicação;Desenvolvimento de Sistemas;Tecnologia em Análise e Desenvolvimento de Sistemas;2000;2;0;;0613S01
+Informação e Comunicação;Desenvolvimento de Sistemas;Tecnologia em Banco de Dados;2000;1;0;;0612B01
+Informação e Comunicação;Gestão e Segurança;Tecnologia em Gestão da Tecnologia da Informação;2000;1;0;;0612G01
+Informação e Comunicação;Desenvolvimento de Sistemas;Tecnologia em Internet das Coisas;2000;3;0;;0613I02
+Informação e Comunicação;Desenvolvimento de Sistemas;Tecnologia em Jogos Digitais;2000;1;0;acervo;0681J01
+Informação e Comunicação;Infraestrutura de Informação e Comunicação;Tecnologia em Redes de Computadores;2000;3;0;;0612R01
+Informação e Comunicação;Infraestrutura de Informação e Comunicação;Tecnologia em Redes de Telecomunicações;2400;4;0;;0714R01
+Informação e Comunicação;Gestão e Segurança;Tecnologia em Segurança Cibernética;2000;2;0;;0612D01
+Informação e Comunicação;Gestão e Segurança;Tecnologia em Segurança da Informação;2000;2;0;;0612S01
+Informação e Comunicação;Infraestrutura de Informação e Comunicação;Tecnologia em Sistemas de Telecomunicações;2400;4;0;;0714S02
+Informação e Comunicação;Desenvolvimento de Sistemas;Tecnologia em Sistemas Embarcados;2400;2;0;;0714S03
+Informação e Comunicação;Desenvolvimento de Sistemas;Tecnologia em Sistemas para Internet;2000;1;0;;0613S02
+Informação e Comunicação;Infraestrutura de Informação e Comunicação;Tecnologia em Telemática;2400;3;0;;0714T01
+Infraestrutura;Mensuração Espacial e Volumétrica;Tecnologia em Agrimensura;2400;5;0;;0731A01
+Infraestrutura;Construção de Obras;Tecnologia em Construção de Edifícios;2400;11;0;;0732C01
+Infraestrutura;Construção de Obras;Tecnologia em Controle de Obras;2400;8;0;;0732C02
+Infraestrutura;Construção de Obras;Tecnologia em Estradas;2400;6;0;;0732E05
+Infraestrutura;Mensuração Espacial e Volumétrica;Tecnologia em Geoprocessamento;2400;4;0;;0532G03
+Infraestrutura;Operações de Transporte;Tecnologia em Gestão Portuária;2400;1;0;;1041G01
+Infraestrutura;Operações de Transporte;Tecnologia em Pilotagem Profissional de Aeronaves;1600;4;0;;1041C01
+Infraestrutura;Operações de Transporte;Tecnologia em Sistemas de Navegação Fluvial;1600;1;0;estaleiro;0716S02
+Infraestrutura;Operações de Transporte;Tecnologia em Transporte Aéreo;1600;1;0;;1041T01
+Infraestrutura;Operações de Transporte;Tecnologia em Transporte Terrestre;1600;1;0;;1041T02
+Produção Alimentícia;;Tecnologia em Agroindústria;2400;5;0;;0811A02
+Produção Alimentícia;;Tecnologia em Alimentos;2400;5;0;;0721A01
+Produção Alimentícia;;Tecnologia em Laticínios;2400;5;0;;0721L01
+Produção Alimentícia;;Tecnologia em Produção de Cacau e Chocolate;2400;5;0;;0811A02
+Produção Alimentícia;;Tecnologia em Produção de Cachaça;2400;7;0;;0721P02
+Produção Alimentícia;;Tecnologia em Produção de Cerveja;2400;5;0;;0721P04
+Produção Alimentícia;;Tecnologia em Viticultura e Enologia;2400;5;0;;0811V01
+Produção Cultural e Design;Comunicação Midiática;Tecnologia em Comunicação Assistiva;1600;2;0;;0211C02
+Produção Cultural e Design;Manifestações Artísticas;Tecnologia em Conservação e Restauro;1600;2;0;atelie oficina;0222C01
+Produção Cultural e Design;Design;Tecnologia em Design de Animação;1600;1;0;;0211A01
+Produção Cultural e Design;Design;Tecnologia em Design de Interiores;1600;3;0;maquetaria;0212D03
+Produção Cultural e Design;Design;Tecnologia em Design de Moda;1600;4;0;atelie tecidoteca;0212M01
+Produção Cultural e Design;Design;Tecnologia em Design de Produto;1600;3;0;;0212D04
+Produção Cultural e Design;Design;Tecnologia em Design Gráfico;1600;3;0;escritorio;0211D01
+Produção Cultural e Design;Comunicação Midiática;Tecnologia em Escrita Criativa;1600;1;0;;0231L02
+Produção Cultural e Design;Comunicação Midiática;Tecnologia em Fotografia;1600;2;0;estudio;0211F01
+Produção Cultural e Design;Manifestações Artísticas;Tecnologia em Luteria;1600;2;0;;0214F01
+Produção Cultural e Design;Comunicação Midiática;Tecnologia em Mídias Sociais Digitais;1600;1;0;;0211P05
+Produção Cultural e Design;Comunicação Midiática;Tecnologia em Produção Audiovisual;1600;1;0;estudio;0211P01
+Produção Cultural e Design;Manifestações Artísticas;Tecnologia em Produção Cênica;1600;2;0;;0211P02
+Produção Cultural e Design;Manifestações Artísticas;Tecnologia em Produção Cultural;2400;2;0;;0211P03
+Produção Cultural e Design;Manifestações Artísticas;Tecnologia em Produção Fonográfica;1600;1;0;estudio;0211P04
+Produção Cultural e Design;Comunicação Midiática;Tecnologia em Produção Multimídia;1600;1;0;;0211P05
+Produção Cultural e Design;Comunicação Midiática;Tecnologia em Produção Publicitária;1600;1;0;estudio estudio estudio;0414P01
+Produção Industrial;Química;Tecnologia em Biocombustíveis;2400;5;0;;0711B01
+Produção Industrial;Química;Tecnologia em Biotecnologia;2400;5;0;;0512B02
+Produção Industrial;Química;Tecnologia em Celulose e Papel;2400;4;0;;0722P01
+Produção Industrial;Materiais;Tecnologia em Cerâmica;2400;5;0;;0722C01
+Produção Industrial;Manufatura;Tecnologia em Construção Naval;2400;8;0;oficina;0716C01
+Produção Industrial;Química;Tecnologia em Cosméticos;2400;4;0;planta;0531Q02
+Produção Industrial;Manufatura;Tecnologia em Gestão da Produção Industrial;2400;3;0;;0413G01
+Produção Industrial;Química;Tecnologia em Petróleo e Gás;2400;4;0;;0724P01
+Produção Industrial;Materiais;Tecnologia em Polímeros;2400;5;0;;0722P02
+Produção Industrial;Manufatura;Tecnologia em Processos Metalúrgicos;2400;10;0;;0715P01
+Produção Industrial;Química;Tecnologia em Processos Químicos;2400;3;0;;0531Q02
+Produção Industrial;Têxtil e Vestuário;Tecnologia em Produção de Vestuário;2400;4;0;tecidoteca;0723P01
+Produção Industrial;Manufatura;Tecnologia em Produção Gráfica;2400;3;0;estudio;0725P01
+Produção Industrial;Têxtil e Vestuário;Tecnologia em Produção Joalheira;2000;4;0;;0722P03
+Produção Industrial;Manufatura;Tecnologia em Produção Moveleira;2400;5;0;;0722P04
+Produção Industrial;Química;Tecnologia em Produção Sucroalcooleira;2400;6;0;;0721P03
+Produção Industrial;Têxtil e Vestuário;Tecnologia em Produção Têxtil;2400;3;0;tecidoteca;0723P02
+Produção Industrial;Materiais;Tecnologia em Projetos de Estruturas Aeronáuticas;2400;7;0;;0716E02
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Agroecologia;2400;5;0;;0811A01
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Apicultura e Meliponicultura;2000;4;0;campo;0811A05
+Recursos Naturais;Pesca e Aquicultura;Tecnologia em Aquicultura;2400;6;0;;0831A01
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Cafeicultura;2400;7;0;;0811C01
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Fruticultura;2400;6;0;;0811F01
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Gestão do Agronegócio;2400;2;0;;0413G09
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Horticultura;2400;6;0;;0812H01
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Irrigação e Drenagem;2400;3;0;;0811I01
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Mecanização em Agricultura de Precisão;2400;9;0;area;0811E01
+Recursos Naturais;Mineração e Extração;Tecnologia em Mineração;2400;4;0;;0724M01
+Recursos Naturais;Produção Agrícola e Pecuária;Tecnologia em Produção de Grãos;2400;7;0;;0811M01
+Recursos Naturais;Pesca e Aquicultura;Tecnologia em Produção Pesqueira;2000;6;0;;0831P01
+Recursos Naturais;Mineração e Extração;Tecnologia em Rochas Ornamentais;2400;3;0;;0724R01
+Recursos Naturais;Silvicultura;Tecnologia em Silvicultura;2400;3;0;terreno herbarios viveiro;0821S01
+Segurança;;Tecnologia em Gestão de Segurança Privada;1600;2;0;;1032S02
+Segurança;;Tecnologia em Investigação e Perícia Judicial;2400;2;0;;1032I01
+Segurança;;Tecnologia em Segurança do Trabalho;2400;5;0;;1022S01
+Segurança;;Tecnologia em Segurança no Trânsito;1600;3;0;;1032S01
+Segurança;;Tecnologia em Segurança Pública;1600;1;0;;1032S03
+Segurança;;Tecnologia em Serviços Penais;1600;1;0;;1032S04
+Turismo, Hospitalidade e Lazer;Serviços de Gastronomia;Tecnologia em Gastronomia;1600;3;0;cozinha;1013G01
+Turismo, Hospitalidade e Lazer;Apoio Técnico a Eventos;Tecnologia em Gestão de Eventos;1600;2;0;;1015E01
+Turismo, Hospitalidade e Lazer;Recreação e Sociabilidade;Tecnologia em Gestão Desportiva e de Lazer;1600;2;0;;1014G01
+Turismo, Hospitalidade e Lazer;Atividades Turísticas;Tecnologia em Gestão de Turismo;1600;1;0;;1015T01
+Turismo, Hospitalidade e Lazer;Acolhimento e Hospedagem;Tecnologia em Hotelaria;1600;1;0;;1015H01
+Militar;Combate Terrestre;Tecnologia em Artilharia;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Cavalaria;2400;2;0;estande;1031C01
+Militar;Combate Aéreo;Tecnologia em Comunicações Aeronáuticas;1600;2;0;estacao;1031C01
+Militar;Combate Terrestre;Tecnologia em Comunicações Militares;2400;3;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Construções Militares;2400;2;0;estande;1031C01
+Militar;Combate Aéreo;Tecnologia em Fotointeligência;1600;2;0;;1031C01
+Militar;Combate Aéreo;Tecnologia em Gerenciamento de Tráfego Aéreo;1600;2;0;;1031C01
+Militar;Combate Aéreo;Tecnologia em Gestão da Manutenção Aeronáutica Militar;1600;2;0;estacao;1031C01
+Militar;Combate Terrestre;Tecnologia em Infantaria;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Intendência;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Manutenção de Aeronave de Asa Rotativa;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Manutenção de Armamento Militar;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Manutenção de Comunicações Militares;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Manutenção de Viatura Blindada;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Manutenção de Viatura Militar;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Manutenção Metal-Mecânica Militar;2400;2;0;estande;1031C01
+Militar;Combate Aéreo;Tecnologia em Meteorologia Aeronáutica;1600;2;0;;1031C01
+Militar;Combate Terrestre;Tecnologia em Música Militar;2400;2;0;estande;1031C01
+Militar;Combate Terrestre;Tecnologia em Saúde Militar;2400;2;0;posto estande;1031C01
+Militar;Combate Aéreo;Tecnologia em Sistemas de Armas da Aeronáutica;1600;1;0;estacao;1031C01
+Militar;Combate Terrestre;Tecnologia em Topografia Militar;2400;2;0;estande;1031C01

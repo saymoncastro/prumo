@@ -1,0 +1,604 @@
+{
+  "titulo": "Parâmetros de referência para caracterizar uma oferta acadêmica (Matriz CONIF e PNP)",
+  "versao": "0.2.0",
+  "data": "2026-12-30",
+  "documento": "docs/dominio/parametros-de-oferta.md",
+  "aviso": "Estrutura de conhecimento para orientar especificação. Não é cadastro homologado nem código de produto. Cada valor carrega classificação e fonte; valores OBSERVADO e HIPOTESE não podem ser apresentados como regra oficial.",
+  "classificacoes": {
+    "NORMATIVA": "Escrito nas Portarias MEC 646/2022 (N2) e 243/2026 (N3), lidas nas cópias preservadas em docs/dominio/evidencias.",
+    "OBSERVADO": "Visto em cadastro ou demonstrativo (C6, Ifes 2026), sem dispositivo que o imponha.",
+    "DERIVADA": "Consequência aritmética de regras identificadas e premissas declaradas.",
+    "HIPOTESE": "Interpretação ou valor típico ainda não comprovado.",
+    "NAO_DETERMINADA": "As fontes não permitem estabelecer."
+  },
+  "matriz": {
+    "vigencia": "N2 (2022) e N3 (publicada em 12/03/2026) trazem o mesmo texto de critérios de peso. Prática observada: exercício 2026, ano-base 2024.",
+    "criterio_referencia_laboratorios": {
+      "classificacao": "NORMATIVA",
+      "fonte": "N2 e N3, Anexo, item 1, 'Critérios utilizados como referência para os pesos dos cursos'",
+      "aplica_se_a": "curso técnico, por 'laboratórios profissionalizantes previstos conforme CNCT 2022'",
+      "faixas": [
+        {
+          "laboratorios": "1",
+          "peso": 1.0
+        },
+        {
+          "laboratorios": "2",
+          "peso": 1.5
+        },
+        {
+          "laboratorios": "3",
+          "peso": 2.0
+        },
+        {
+          "laboratorios": "4 ou mais",
+          "peso": 2.5
+        }
+      ],
+      "peso_efetivo_por_curso": "Campo de cadastro: 'baseado em levantamento efetuado pela Comissão de Pesos e Bonificação' (N2 e N3, dados estruturados da Matrícula Total). A contagem no catálogo público reproduz o cadastro em 78% (só itens 'Laboratório') ou 95% (todo ambiente especializado, exceto biblioteca) de 134 cursos técnicos comparáveis."
+    },
+    "bonus_agropecuaria": {
+      "fator": 1.5,
+      "classificacao": "NORMATIVA",
+      "fonte": "N2 e N3, Anexo, Etapa 3; RMO-011",
+      "enquadramento": "Marcação por curso no cadastro da Comissão. Observado em C6 (aba PLOA 2027): 16 técnicos e 10 tecnólogos, quase todos do eixo Recursos Naturais (Produção Agrícola e Pecuária, Pesca e Aquicultura, Silvicultura), mais Agroindústria, Viticultura e Enologia, Açúcar e Álcool e Produção Sucroalcooleira. Mineração e Geologia não recebem.",
+      "com_stricto_sensu": "NAO_DETERMINADA: o 3,75 já contém bonificação própria de 50% (RMO-012)."
+    },
+    "fatores_modalidade": {
+      "classificacao": "NORMATIVA",
+      "fonte": "N3, Anexo, Matrícula Total EaD; RMO-013 e RMO-067",
+      "incide_sobre": "valor de referência da matrícula (R$), não sobre a MT",
+      "valores": [
+        {
+          "situacao": "presencial",
+          "fator": 1.0
+        },
+        {
+          "situacao": "EaD com financiamento próprio",
+          "fator": 0.8
+        },
+        {
+          "situacao": "EaD com financiamento externo",
+          "fator": 0.25
+        },
+        {
+          "situacao": "MOOC",
+          "fator": 0.08,
+          "nota": "Novo em N3. Em 2026, pré-N3, o Ifes monetizou MOOC a zero e o IFMT a 0,8 fora de F (RMO-041, RMO-067)."
+        }
+      ],
+      "observado_em_B_2026": {
+        "denominador": {
+          "presencial": 1.0,
+          "ead_externo": 0.25,
+          "mooc": 0.0,
+          "ead_proprio": 0.8
+        },
+        "valor_unitario": {
+          "presencial": 1.0,
+          "ead_externo": 0.0625,
+          "mooc": 0.0,
+          "ead_proprio": 0.8
+        },
+        "nota": "A divisão adicional por quatro no EaD externo é anomalia da planilha do Ifes (RMO-040)."
+      }
+    },
+    "mt_por_matricula_ano": {
+      "classificacao": "DERIVADA",
+      "fonte": "RMO-066 (F-28), ramo de ciclo longo e regular, ano completo",
+      "formula": "MT = [min(CH do ciclo, CH reconhecida) / (duração em anos × 800)] × peso × (1,5 se agro)",
+      "nota": "Ciclo com menos de 365 dias: MT da matrícula = CH reconhecida / 800 × fração do ciclo no ano-base × peso. Retido: metade dos dias e metade da matrícula, por até três anos; FIC retido vale zero (RMO-073)."
+    },
+    "retidos": {
+      "classificacao": "NORMATIVA",
+      "fonte": "N3, Anexo, passos 5 e 8; RMO-015, RMO-066, RMO-073",
+      "regra": "Ciclo encerrado: metade dos dias do período e metade das matrículas, isto é, 25% da intensidade anual, por até três anos após o fim previsto; depois, zero. FIC retido: zero (observado, sem dispositivo)."
+    }
+  },
+  "tipos": [
+    {
+      "id": "tecnico_subsequente",
+      "nome": "Técnico subsequente",
+      "peso": {
+        "regra": "critério de referência (1,0 a 2,5)",
+        "valores": [
+          1.0,
+          1.5,
+          2.0,
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "valor_por_curso": "cadastro da Comissão"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          800,
+          1000,
+          1200
+        ],
+        "regra": "CH mínima do CNCT",
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 16 de 16 linhas; C6 PLOA 2027: 133 de 135 cursos"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          1.0,
+          1.5,
+          2.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Técnico",
+        "conta_para": [
+          "cursos técnicos (50%)"
+        ],
+        "fech": 1
+      }
+    },
+    {
+      "id": "tecnico_concomitante",
+      "nome": "Técnico concomitante",
+      "peso": {
+        "regra": "critério de referência (1,0 a 2,5)",
+        "valores": [
+          1.0,
+          1.5,
+          2.0,
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "valor_por_curso": "cadastro da Comissão"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          800,
+          1000,
+          1200
+        ],
+        "regra": "CH mínima do CNCT",
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 18 de 18 linhas"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          1.0,
+          1.5,
+          2.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Técnico",
+        "conta_para": [
+          "cursos técnicos (50%)"
+        ],
+        "fech": 1
+      }
+    },
+    {
+      "id": "tecnico_integrado",
+      "nome": "Técnico integrado ao ensino médio",
+      "peso": {
+        "regra": "critério de referência com piso 1,5",
+        "valores": [
+          1.5,
+          2.0,
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "evidencia": "Ifes 2026: nenhuma das 25 linhas abaixo de 1,5; Administração e Portos valem 1,5 no integrado e 1,0 no concomitante/subsequente"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          3000,
+          3100,
+          3200
+        ],
+        "regra": "3.000, 3.100 ou 3.200 h conforme habilitação de 800, 1.000 ou 1.200 h no CNCT",
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 25 de 25 linhas",
+        "fonte_normativa": "Escala da Resolução CNE/CEB nº 6/2012, art. 27, revogada em 2021; normas vigentes (CNE/CP nº 2/2026, art. 29) fixam piso único de 3.000 h. Convenção herdada no cadastro."
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          3.0,
+          4.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Técnico",
+        "conta_para": [
+          "cursos técnicos (50%)"
+        ],
+        "fech": 1
+      }
+    },
+    {
+      "id": "tecnico_proeja",
+      "nome": "Técnico Proeja (integrado ou concomitante)",
+      "peso": {
+        "regra": "2,5 fixo ('Cursos Proeja: Peso 2,5')",
+        "valores": [
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "evidencia": "Ifes 2026: 5 de 5 linhas, inclusive Guia de Turismo, cujo subsequente vale 1,0"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          2400
+        ],
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 5 de 5 linhas, para habilitações de 800 e de 1.200 h",
+        "fonte_normativa": "Decreto nº 5.840/2006, art. 4º (mínimo de 2.400 h), em vigor"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          3.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Técnico",
+        "conta_para": [
+          "cursos técnicos (50%)",
+          "EJA (10%)"
+        ],
+        "fech": 1
+      }
+    },
+    {
+      "id": "tecnologia",
+      "nome": "Tecnólogo (curso superior de tecnologia)",
+      "peso": {
+        "regra": "'verticalização a partir do critério de referência'",
+        "valores": [
+          1.0,
+          1.5,
+          2.0,
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "valor_por_curso": "cadastro da Comissão; contagem de laboratórios do CNCST reproduz 82% a 87% (HIPOTESE de estimativa)"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          1600,
+          2000,
+          2400
+        ],
+        "regra": "CH mínima do CNCST",
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 6 de 6 linhas; C6 PLOA 2027: 68 de 68 cursos"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          2.0,
+          2.5,
+          3.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Graduação",
+        "conta_para": [],
+        "fech": 1,
+        "fator_graduacao_na_rap": "20/18"
+      }
+    },
+    {
+      "id": "bacharelado",
+      "nome": "Bacharelado",
+      "peso": {
+        "regra": "'verticalização a partir do critério de referência'",
+        "valores": [
+          1.0,
+          1.5,
+          2.0,
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "valor_por_curso": "cadastro da Comissão; não há catálogo nacional com infraestrutura",
+        "evidencia": "C6 PLOA 2025: 219 de 355 linhas em 2,5; Ifes 2026: 20 de 24"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          2400,
+          2700,
+          3000,
+          3200,
+          3600,
+          3700,
+          4000
+        ],
+        "classificacao": "OBSERVADO",
+        "evidencia": "C6 PLOA 2025; Ifes 2026 usa 2.400, 3.000, 3.200 e 3.600",
+        "fonte_normativa": "Resoluções CNE/CES nº 2/2007 (quadro anexo) e nº 4/2009, em vigor"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          4.0,
+          5.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Graduação",
+        "conta_para": [],
+        "fech": 1,
+        "fator_graduacao_na_rap": "20/18"
+      }
+    },
+    {
+      "id": "licenciatura",
+      "nome": "Licenciatura",
+      "peso": {
+        "regra": "2,5 fixo",
+        "valores": [
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "evidencia": "C6 PLOA 2025: 311 de 311; Ifes 2026: 14 de 14"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          3200
+        ],
+        "classificacao": "OBSERVADO",
+        "evidencia": "C6 PLOA 2025: 290 de 311; Ifes 2026: 14 de 14",
+        "fonte_normativa": "Resolução CNE/CP nº 4/2024, art. 14, § 1º, em vigor"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          4.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Graduação",
+        "conta_para": [
+          "formação de professores (20%)"
+        ],
+        "fech": 1,
+        "fator_graduacao_na_rap": "20/18"
+      }
+    },
+    {
+      "id": "especializacao",
+      "nome": "Especialização (lato sensu)",
+      "peso": {
+        "regra": "'indicação de peso a partir dos critérios de referência'",
+        "valores": [
+          1.0,
+          1.5,
+          2.0,
+          2.5
+        ],
+        "classificacao": "NORMATIVA",
+        "valor_por_curso": "cadastro da Comissão",
+        "evidencia": "C6 PLOA 2025: 536 de 743 linhas em 1,0; Ifes 2026: 17 em 1,0, 1 em 1,5, 20 em 2,0 e 12 em 2,5"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          360
+        ],
+        "classificacao": "OBSERVADO",
+        "evidencia": "C6 PLOA 2025: 740 de 743; Ifes 2026: 50 de 50",
+        "fonte_normativa": "Resolução CNE/CES nº 4/2026, art. 4º, I, em vigor desde 11/12/2026"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          1.0,
+          1.5
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Pós-graduação lato sensu",
+        "conta_para": [
+          "formação de professores, quando voltada à docência (a confirmar)"
+        ],
+        "fech": 1,
+        "fec": 1.0
+      }
+    },
+    {
+      "id": "mestrado",
+      "nome": "Mestrado acadêmico ou profissional",
+      "peso": {
+        "regra": "3,75 fixo (2,5 mais 50%)",
+        "valores": [
+          3.75
+        ],
+        "classificacao": "NORMATIVA",
+        "evidencia": "C6 PLOA 2025: 151 de 152; Ifes 2026: 14 de 14"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          360
+        ],
+        "classificacao": "OBSERVADO",
+        "evidencia": "C6 PLOA 2025: 150 de 152; Ifes 2026: 14 de 14",
+        "fonte_normativa": "Nenhuma: a Resolução CNE/CES nº 7/2017 não fixa horas; convenção do cadastro"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          2.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Pós-graduação stricto sensu",
+        "conta_para": [],
+        "fech": 1,
+        "fec": 1.0
+      }
+    },
+    {
+      "id": "doutorado",
+      "nome": "Doutorado",
+      "peso": {
+        "regra": "3,75 fixo (2,5 mais 50%)",
+        "valores": [
+          3.75
+        ],
+        "classificacao": "NORMATIVA",
+        "evidencia": "C6 PLOA 2025: 34 de 34; Ifes 2026: 3 de 3"
+      },
+      "ch_reconhecida_h": {
+        "valores": [
+          460
+        ],
+        "classificacao": "NAO_DETERMINADA",
+        "evidencia": "C6 PLOA 2025: 460 h em 21 linhas, vazio em 13; Ifes 2026: 465, 840 e 885 h em três ciclos do mesmo programa"
+      },
+      "duracao_tipica_anos": {
+        "valores": [
+          4.0
+        ],
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Pós-graduação stricto sensu",
+        "conta_para": [],
+        "fech": 1,
+        "fec": 1.0
+      }
+    },
+    {
+      "id": "fic",
+      "nome": "FIC (qualificação profissional, formação inicial e formação continuada)",
+      "peso": {
+        "regra": "1,0 fixo",
+        "valores": [
+          1.0
+        ],
+        "classificacao": "NORMATIVA",
+        "evidencia": "C6 PLOA 2025: 12.833 de 12.833; Ifes 2026: 94 de 94 (FIC, FIC concomitante, FIC subsequente)"
+      },
+      "ch_reconhecida_h": {
+        "regra": "a do próprio ciclo; sem carga de catálogo na maioria do cadastro",
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 5 a 1.400 h; C6 PLOA 2025: CH zero ou vazia em 6.047 de 6.542 linhas de qualificação"
+      },
+      "duracao_tipica_anos": {
+        "regra": "ciclo curto, em dias",
+        "classificacao": "HIPOTESE"
+      },
+      "pnp": {
+        "nivel": "Qualificação profissional (FIC)",
+        "conta_para": [],
+        "nota": "FECH da PNP para FIC = CH/800; excluída do IEA usado na Matriz",
+        "fech": "carga mínima ÷ 800",
+        "fec": 1.1
+      }
+    },
+    {
+      "id": "fic_proeja",
+      "nome": "FIC Proeja (integrado ou concomitante)",
+      "peso": {
+        "regra": "2,5",
+        "valores": [
+          2.5
+        ],
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 5 de 5 linhas; coerente com 'Cursos Proeja: Peso 2,5'"
+      },
+      "ch_reconhecida_h": {
+        "regra": "a do próprio ciclo",
+        "classificacao": "OBSERVADO",
+        "evidencia": "Ifes 2026: 60 a 1.404 h"
+      },
+      "pnp": {
+        "nivel": "Qualificação profissional (FIC)",
+        "conta_para": [
+          "EJA (10%)"
+        ],
+        "fech": "carga mínima ÷ 800",
+        "fec": 1.1
+      }
+    },
+    {
+      "id": "fic_integrado",
+      "nome": "FIC integrado",
+      "peso": {
+        "regra": "1,5",
+        "valores": [
+          1.5
+        ],
+        "classificacao": "HIPOTESE",
+        "evidencia": "Ifes 2026: 1 linha; possível extensão do piso do integrado"
+      },
+      "pnp": {
+        "nivel": "Qualificação profissional (FIC)",
+        "conta_para": [],
+        "fech": "carga mínima ÷ 800",
+        "fec": 1.1
+      }
+    },
+    {
+      "id": "especializacao_tecnica",
+      "nome": "Especialização técnica de nível médio",
+      "peso": {
+        "regra": "1,0",
+        "valores": [
+          1.0
+        ],
+        "classificacao": "OBSERVADO",
+        "evidencia": "C6 PLOA 2025: 7 de 7; Ifes 2026: 1 de 1; não citada nas portarias"
+      },
+      "ch_reconhecida_h": {
+        "classificacao": "NAO_DETERMINADA",
+        "evidencia": "C6: 160 e 300 h; Ifes 2026: 1.000 h em uma linha"
+      },
+      "pnp": {
+        "nivel": "Técnico (a confirmar)",
+        "conta_para": [],
+        "fech": 1
+      }
+    },
+    {
+      "id": "educacao_basica",
+      "nome": "Educação básica não profissional",
+      "peso": {
+        "regra": "ensino básico 2,0; fundamental I 2,0; fundamental II 1,5; ensino médio 1,5",
+        "valores": [
+          1.5,
+          2.0
+        ],
+        "classificacao": "NORMATIVA",
+        "evidencia": "C6 PLOA 2025: todas as linhas"
+      },
+      "nota": "Fora do escopo usual de um Instituto Federal; listada para completar a regra."
+    }
+  ],
+  "pnp": {
+    "fonte": "Portaria Setec/MEC nº 146/2021 (arts. 2º, 5º e 7º; Anexo II) e Portaria MEC nº 1.162/2018; fichas do guia da PNP de 2026. O guia de 2018 (C9), com fator de nível de curso e carga dividida pela duração, está superado.",
+    "matricula_equivalente": "Mateq = Mat × fech × fec",
+    "fech": "1 em todo curso, exceto qualificação profissional; em FIC, carga horária mínima regulamentada ÷ 800",
+    "fec": "Fator de esforço de curso, por curso, no Anexo II da Portaria 146/2021 (pnp-fec-portaria-146-2021.csv): qualificação 1,100; especialização, mestrado e doutorado 1,000; técnico, tecnologia, licenciatura e bacharelado de 1,000 a 1,500",
+    "rap": "(Mateq de graduação × 20/18 + Mateq dos demais cursos) ÷ professores equivalentes (20 h = 0,5; 40 h e DE = 1); a meta de 20 vale para a RAP presencial",
+    "financiamento": "Indicadores calculados em separado para cursos do orçamento anual e de programas diversos (art. 7º); formação de professores só conta matrícula sem financiamento externo",
+    "retidos": "Contam como matrícula atendida enquanto em curso; não há jubilamento; em FIC não se prevê retenção",
+    "usos": [
+      "percentuais legais (técnicos 50%, formação de professores 20%, EJA 10%)",
+      "relação aluno-professor presencial (meta 20)"
+    ],
+    "nao_confundir": "O fec não entra na Matrícula Total da Matriz; peso do curso, bônus agro e carga horária não entram na matrícula equivalente da PNP. A sigla FECH tem sentidos diferentes nas duas normas."
+  },
+  "catalogos": {
+    "cnct": {
+      "edicao": "4ª edição, 2020 (versão vigente no portal em 30/12/2026)",
+      "cursos": 218,
+      "denominacoes_distintas": 215,
+      "arquivo_derivado": "cnct-4ed-cursos.csv"
+    },
+    "cncst": {
+      "edicao": "4ª edição, 2024 (portal alterado em 17/11/2026)",
+      "cursos": 153,
+      "arquivo_derivado": "cncst-4ed-cursos.csv"
+    }
+  }
+}
